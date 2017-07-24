@@ -7,8 +7,8 @@
 ```markdown
 ## Mailing Lists
 
-- [ ] concourse@pivotal.io
-- [ ] wing_alert@pivotal.io
+- [ ] concourse at pivotal.io
+- [ ] wing_alert at pivotal.io
 
 ## Calendars
 
