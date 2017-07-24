@@ -6,6 +6,10 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 
 * [[Reimaging Workstations]]
 
+## Releasing
+
+* [[Patch Release]]
+
 ## Workers
 
 * [[Windows Worker]]
