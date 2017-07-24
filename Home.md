@@ -6,7 +6,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 
 * [[Reimaging Workstations]]
 
-# Workers
+## Workers
 
 * [[Windows Worker]]
 * [[Darwin Worker]]
