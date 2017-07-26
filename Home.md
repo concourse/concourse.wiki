@@ -6,6 +6,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 # Team Operations
 
 * [[Developer Onboarding Checklist]]
+* [[Developer Offboarding Checklist]]
 * [[Reimaging Workstations]]
 
 ## Releasing
