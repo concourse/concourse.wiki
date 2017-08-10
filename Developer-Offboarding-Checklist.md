@@ -54,7 +54,7 @@
 
 # Checklist
 
-- [ ] Update the [template](/concourse/onboarding/wiki/Developer-Offboarding-Checklist) with improvements made
+- [ ] Update the [template](/concourse/concourse/wiki/Developer-Offboarding-Checklist) with improvements made
 
 [pilots]: http://pilots.cfapps.io
 ```
