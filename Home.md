@@ -8,6 +8,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [[Developer Onboarding Checklist]]
 * [[Developer Offboarding Checklist]]
 * [[Reimaging Workstations]]
+* [[CredHub]]
 
 ## Releasing
 
