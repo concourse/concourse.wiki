@@ -4,6 +4,8 @@
 
 ### Restarting
 
-1. Open terminal
-1. `cd /Users/pilot/Worker`
-1. `./start`
+```
+cd /Users/pilot/Worker
+sudo pkill concourse
+./start
+```
