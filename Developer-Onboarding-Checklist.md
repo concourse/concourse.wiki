@@ -18,7 +18,6 @@
 ## Accounts
 
 - [ ] Github
-- [ ] CodeTree
 - [ ] LastPass
 - [ ] [Slack][slack]
 - [ ] [PagerDuty][pagerduty]
