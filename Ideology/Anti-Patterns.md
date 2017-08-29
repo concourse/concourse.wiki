@@ -33,7 +33,7 @@ A few common examples:
   for varying params to be dynamic, and this may grow over time for an
   individual resource, leading to multiple ways for everything to be
   configured.
-  
+
   A generic proposal for solving this existing problem exists in
   https://github.com/concourse/concourse/issues/684.
 
@@ -67,12 +67,12 @@ A few examples:
 * Being able to disable the automatic `get` after a `put` step. This is usually
   done for optimization purposes, because the `get` can be expensive. There are
   many problems with turning this knob.
-  
+
   The first problem with turning this knob is that you may have to turn it
   again later. An engineer may add a `task` or a `put` that needs the resource,
   not realizing the `get` was disabled, leading to confusion and failed builds
   until they figure it out.
-  
+
   The second problem is that it introduces mental overhead to pipeline
   maintenance: now every `put` will come with the question of "should I disable
   the `get`?".
@@ -131,3 +131,24 @@ which can be inspected with standard tooling. Tasks can ensure those tools
 
 This adds tech debt that we'll just want to remove, and we already have the
 long-term fix in sight.
+
+
+# `kitchen-sink-config`
+
+By allowing the wildcard "set any env vars or config flags you want", we can
+no longer know what features people are relying on, and the code becomes
+dangerous to refactor.
+
+This first became apparent in the [Docker Image
+resource](https://github.com/concourse/docker-image-resource). A PR added a
+`server_args` param, allowing any flags to be passed to the `dockerd` server.
+This was then depended on by users for configuring things like
+`--insecure-registries`. One day though, we decided to refactor the `check`
+command to *no longer run `dockerd`*, and instead use native Go Docker APIs.
+This made `server_args` no longer relevant for `check`, and thus made it
+impossible to support insecure registries.
+
+If a feature is to be supported, it should have a high-level configuration.
+Resources should have high-level settings in `params` for everything, and
+understand every input. Even if it means stringing together a bunch of
+pass-through configs.
