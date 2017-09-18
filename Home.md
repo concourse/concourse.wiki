@@ -2,6 +2,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 
 * [[Anti Patterns]]
 * [[Schema Inspection Queries]]
+* [[Resource Guidelines]]
 
 # Team Operations
 
