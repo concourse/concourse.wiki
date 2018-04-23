@@ -21,8 +21,8 @@
 - [ ] LastPass
 - [ ] Discord
 - [ ] Discourse
-- [ ] [PagerDuty][pagerduty]
-- [ ] [Pilots][pilots]
+- [ ] PagerDuty
+- [ ] Pilots
 
 ## Github access
 
