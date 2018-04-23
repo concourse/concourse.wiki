@@ -112,7 +112,8 @@ we're able to have so few primitives to express so many things.
 
 # `multi-source-of-truth`
 
-This repeats information can already be obtained from the source of truth.
+This repeats information which can already be obtained from the source of
+truth.
 
 An example of this would be taking metadata from the `git` resource (e.g. the
 ref or author of the commit) and exposing it to tasks via environment
