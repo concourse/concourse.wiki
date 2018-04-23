@@ -19,7 +19,8 @@
 
 - [ ] Github
 - [ ] LastPass
-- [ ] [Slack][slack]
+- [ ] Discord
+- [ ] Discourse
 - [ ] [PagerDuty][pagerduty]
 - [ ] [Pilots][pilots]
 
