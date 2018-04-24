@@ -37,7 +37,7 @@ For each PR, check for the following:
 
 * Are there tests for their change?
   * If yes, give them a look, but don't be too picky here; literally everyone writes their tests differently. It's one thing to have a consistent style and it's another thing to force a feedback cycle over it.
-    * Do they sufficiently reduce risk? Are there any critical paths un-covered? Is everything faked out and then never tested at the integration point?
+    * Do they sufficiently reduce risk? Are there any critical paths without test coverage? Is everything faked out and then never tested at the integration point?
     * If you have genuine concerns, you should absolutely ask about it and/or request changes - test debt is no joke.
   * If there are no tests, have we enabled them to write the tests?
     * If so, ask them to write tests and apply the "needs-tests" label.
