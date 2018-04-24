@@ -2,6 +2,8 @@
 
 * Think breadth-first, not depth first. Open a bunch of tabs and start as many conversations as necessary. Most PRs have at least one feedback cycle - it's best to have as many in flight as possible so we don't keep both sides waiting.
 
+* Be appreciative. Even if the PR has problems, they took the time to submit it. Thank them!
+
 * Comment early and comment often. No one likes waiting for their PR to be acknowledged. Level with them - ask questions, don't be a roman emperor. Work with them towards the end goal if necessary, and give guidance if their initial approach isn't quite right. Let them know about any architectural concerns, no matter how big the scope may be.
   
   Don't expect them to be willing to take on a much larger amount of scope, but give them the opportunity, while letting them know it's OK to not have the time/confidence to follow through.
@@ -14,10 +16,6 @@
 
   Caveats:
 
-  * Watch out for code that could cause the ATC to panic/blow up.
-    * Skim for unchecked `err`s, potential `nil` panics, or explicit `panic()` calls.
-  * Watch out for mistakes that could lead to a security exploit.
-  * Pay special attention to changes that affect people upon upgrading without even opting-in. If something's on by default, or controlled by API/user input (e.g. pipeline config), it could result in widespread breakage or leaks.
 
 
 # PR Checklist
@@ -57,6 +55,20 @@ For each PR, check for the following:
 
 * Does the feature work?
   * This can sometimes be tricky to test manually. If you don't feel like you have the time or expertise to determine this completely, that's OK. Ask if they've tried it out themselves.
+
+* How does the change itself look?
+  * Again, try not to be too picky. It may not be how you would have written it, but is it really worth the feedback cycle? No code is ever permanent.
+  * Watch out for code that could cause the ATC to panic/blow up.
+    * Skim for unchecked `err`s, potential `nil` panics, or explicit `panic()` calls.
+  * Watch out for mistakes that could lead to a security exploit or leak.
+  * Are they logging conventionally?
+    * Look for any rogue print statements or log lines from debugging and ask for them to be removed.
+    * `messages-should-look-like-this`, failures should be phrased like `failed-to-do-x`. Lager messages aren't sentences.
+    * No format strings in Lager messages! Use `lager.Data` instead.
+    * Pass around a `lager.Logger`, don't have a long-lived logger on a `struct` if it can be avoided.
+      * Even better, use `lagerctx`.
+
+  * Pay special attention to changes that affect people upon upgrading without even opting-in. If something's on by default, or controlled by API/user input (e.g. pipeline config), it could result in widespread breakage or leaks.
 
 * Are there any TODOs? As a rule of thumb, they *probably* shouldn't be merged
   in, and definitely shouldn't be merged in without at least discussing it.
