@@ -14,9 +14,6 @@
 
 * As long as no regressions are introduced elsewhere, it's not the worst thing in the world if we pull in a feature that is a bit hokey or unfinished. More PRs can be submitted later - contributors deserve a feedback loop, too.
 
-  Caveats:
-
-
 
 # PR Checklist
 
