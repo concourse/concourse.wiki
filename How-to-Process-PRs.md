@@ -51,10 +51,26 @@ For each PR, check for the following:
   * Try to think of any pitfalls of the new feature.
   * If you're not comfortable with determining this, apply the "needs-validation" label.
 
+* Do the tests pass?
+  * A failed build can be a bad indicator of "working" as sometimes PRs need to be submitted to multiple repos (e.g. `fly`, `atc`, `go-concourse`). Try checking them all out locally and running the tests.
+  * If not, was it for a good reason?
+    * If so, let them know.
+    * If not, what can we do to make us trust the PR pipeline more?
+
 * Does the feature work?
-  * This can sometimes be tricky to test manually. If you don't feel like you
-    have the time or expertise to determine this completely, that's OK. Ask if
-    they've tried it out themselves.
+  * This can sometimes be tricky to test manually. If you don't feel like you have the time or expertise to determine this completely, that's OK. Ask if they've tried it out themselves.
 
 * Are there any TODOs? As a rule of thumb, they *probably* shouldn't be merged
   in, and definitely shouldn't be merged in without at least discussing it.
+
+
+# Merging
+
+* Go ahead and merge as normal, don't worry about squashing or avoiding a merge commit, but you can if you want.
+* Bump any submodules as necessary in `concourse/concourse`.
+* Are there any docs to be updated or written?
+  * If so, you don't have to add them right now, you can just add the "needs-docs" label.
+* Are there any BOSH properties or K8s configs that should be added to expose the feature?
+  * If so, you don't have to add them right now, you can just add the "needs-exposed" label.
+* Are there any issues that the PR "fixed/closed" but didn't actually fix/close?
+  * If so, go close them and reference the PR.
