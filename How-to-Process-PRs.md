@@ -77,7 +77,7 @@ For each PR, check for the following:
   * GitHub lets you resolve merge conflicts in the UI, but it can be a bit janky sometimes and makes you resolve it twice (I don't know why).
   * Feel free to merge via the commandline instructions, too. This could also be a good time for "quick fixes" if you noticed small things that would be OK to fix/clean up without asking.
 * Bump any submodules as necessary in `concourse/concourse`.
-  * You can be kind of lazy about this if you want; I sometimes merge a few and then just run `./scripts/bump-all; ./scripts/preflight-checklist`.
+  * You can be kind of lazy about this if you want; I sometimes merge a few and then just run `./scripts/bump; ./scripts/preflight-checklist`.
 * Are there any docs to be updated or written?
   * If so, you don't have to add them right now, you can just add the "needs-docs" label.
 * Are there any BOSH properties or K8s configs that should be added to expose the feature?
