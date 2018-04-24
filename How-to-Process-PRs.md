@@ -29,19 +29,8 @@ For each PR, check for the following:
   * If so, let them know in the kindest way possible and suggest an alternative approach.
 
 * Is this a bug fix, or a feature?
-  * Apply the appropriate label if so. This determines whether it will be in the release notes.
+  * Apply the appropriate label. This determines whether it will be in the release notes.
   * If it's just a typo fix, don't bother.
-
-* Are there tests for their change?
-  * If yes, give them a look, but don't be too picky here; literally everyone
-    writes their tests differently. It's one thing to have a consistent style
-    and it's another thing to force a feedback cycle over it.
-    * Do they sufficiently reduce risk? Are there any critical paths un-covered? Is everything faked out and then never tested at the integration point?
-    * If you have genuine concerns, you should absolutely ask about it and/or request changes - test debt is no joke.
-  * If there are no tests, have we enabled them to write the tests?
-    * If so, ask them to write tests and apply the "needs-tests" label.
-    * If not, consider merging anyway and think about how we could improve this. We don't want to force people to come up with their own testing strategy.
-  * Are there tests that should be added in another repo, e.g. Testflight or TopGun?
 
 * Does the change fit our product vision?
   * This is less obvious and more of a gut feel.
@@ -50,6 +39,15 @@ For each PR, check for the following:
   * If you're not sure, ask around and discuss with the team.
   * Try to think of any pitfalls of the new feature.
   * If you're not comfortable with determining this, apply the "needs-validation" label.
+
+* Are there tests for their change?
+  * If yes, give them a look, but don't be too picky here; literally everyone writes their tests differently. It's one thing to have a consistent style and it's another thing to force a feedback cycle over it.
+    * Do they sufficiently reduce risk? Are there any critical paths un-covered? Is everything faked out and then never tested at the integration point?
+    * If you have genuine concerns, you should absolutely ask about it and/or request changes - test debt is no joke.
+  * If there are no tests, have we enabled them to write the tests?
+    * If so, ask them to write tests and apply the "needs-tests" label.
+    * If not, consider merging anyway and think about how we could improve this. We don't want to force people to come up with their own testing strategy.
+  * Are there tests that should be added in another repo, e.g. Testflight or TopGun?
 
 * Do the tests pass?
   * A failed build can be a bad indicator of "working" as sometimes PRs need to be submitted to multiple repos (e.g. `fly`, `atc`, `go-concourse`). Try checking them all out locally and running the tests.
