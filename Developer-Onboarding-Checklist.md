@@ -39,8 +39,6 @@
 
 ## Slack Channels
 
-- [ ] concourseci#team
-- [ ] concourseci#flight-plan
 - [ ] Pivotal#concourse-wings
 
 ## Dev Setup
