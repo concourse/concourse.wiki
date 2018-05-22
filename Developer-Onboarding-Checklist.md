@@ -62,7 +62,7 @@
 - [ ] Update the [template](/concourse/concourse/wiki/Developer-Onboarding-Checklist) with improvements made
 
 [slack]: https://concourseci.slack.com
-[encrypted-driver]: http://tammersaleh.com/posts/building-an-encrypted-usb-drive-for-your-ssh-keys-in-os-x/
+[encrypted-drive]: https://github.com/pivotal-legacy/usb-login-scripts
 [pagerduty]: https://cfoundry.pagerduty.com
 [pilots]: http://pilots.cfapps.io
 ```
