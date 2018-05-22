@@ -5,61 +5,47 @@
 1. Copy paste the markdown below into the description
 
 ```markdown
-## Mailing Lists
+# File an Ask Ticket
+- Mailing Lists
+    - [ ] concourse at pivotal.io
+    - [ ] wing_alert at pivotal.io
+- Accounts
+    - [ ] PagerDuty
+- Github access
+    - [ ] pivotal-cf/concourse-wings
+- LastPass access
+    - [ ] Shared-Concourse
 
-- [ ] concourse at pivotal.io
-- [ ] wing_alert at pivotal.io
+# Ask a PM/Anchor
+- Calendars
+    - [ ] Concourse
+    - [ ] Concourse OOO
+- Github access
+    - [ ] concourse/Pivotal team
 
-## Calendars
-
-- [ ] Concourse
-- [ ] Concourse OOO
-
-## Accounts
-
-- [ ] Github
-- [ ] LastPass
-- [ ] Discord
-- [ ] Discourse
-- [ ] PagerDuty
-- [ ] Pilots
-
-## Github access
-
-- [ ] concourse/Pivotal team
-- [ ] pivotal-cf/concourse-wings
-
-## LastPass access
-
-- [ ] Shared-Concourse
-
-## GCP Project owner access
-
-- [ ] cf-concourse-production
-
-## Slack Channels
-
-- [ ] Pivotal#concourse-wings
-
-## Dev Setup
-
-- [ ] .git-authors
-
-## SSH Keys
-
-- [ ] Get USB thumb drive
-- [ ] [Reformat as encrypted drive][encrypted-drive]
-- [ ] Create SSH key pair and add to Github account
-
-## PagerDuty
-
-## Readings
-
-- [ ] bit.ly/concourse-wiki
-
-## Checklist
-
-- [ ] Update the [template](/concourse/concourse/wiki/Developer-Onboarding-Checklist) with improvements made
+# Do yourself/with a pair
+- Accounts
+    - [ ] Github
+    - [ ] LastPass
+    - [ ] Discourse
+    - [ ] Discord (check Discourse for invite)
+    - [ ] Pilots
+- GCP Project owner access
+    - [ ] cf-concourse-production
+- Slack Channels
+    - [ ] Pivotal#concourse-wings
+- Dev Setup
+    - [ ] .git-authors
+- SSH Keys
+    - [ ] Get USB thumb drive
+    - [ ] [Reformat as encrypted drive][encrypted-drive]
+    - [ ] Create SSH key pair and add to Github account
+- PagerDuty
+    - [ ] Concourse Toronto
+- Readings
+    - [ ] bit.ly/concourse-wiki
+- Checklist
+    - [ ] Update the [template](/concourse/concourse/wiki/Developer-Onboarding-Checklist) with improvements made
 
 [slack]: https://concourseci.slack.com
 [encrypted-drive]: https://github.com/pivotal-legacy/usb-login-scripts
