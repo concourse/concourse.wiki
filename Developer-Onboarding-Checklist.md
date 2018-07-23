@@ -11,8 +11,6 @@
     - [ ] wing_alert at pivotal.io
 - Accounts
     - [ ] PagerDuty
-- Github access
-    - [ ] pivotal-cf/concourse-wings
 - LastPass access
     - [ ] Shared-Concourse
 
@@ -33,6 +31,7 @@
 - GCP Project owner access
     - [ ] cf-concourse-production
 - Slack Channels
+    - [ ] Pivotal#concourse-private
     - [ ] Pivotal#concourse-wings
 - Dev Setup
     - [ ] .git-authors
