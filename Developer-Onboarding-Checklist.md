@@ -29,7 +29,7 @@
     - [ ] LastPass
     - [ ] Discourse
     - [ ] Discord (check Discourse for invite)
-    - [ ] Pilots
+    - [ ] Parrit
 - GCP Project owner access
     - [ ] cf-concourse-production
 - Slack Channels
