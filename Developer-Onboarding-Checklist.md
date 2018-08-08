@@ -5,14 +5,31 @@
 1. Copy paste the markdown below into the description
 
 ```markdown
-# File an Ask Ticket
-- Mailing Lists
-    - [ ] concourse at pivotal.io
-    - [ ] wing_alert at pivotal.io
-- Accounts
-    - [ ] PagerDuty
-- LastPass access
-    - [ ] Shared-Concourse
+# File an Ask Ticket (ask-cf@pivotal.io)
+
+    Hi Ask!
+
+    We have a new team member on Concourse.
+
+    First and last name: 
+    Email: 
+    Location:
+    Affiliation: PIVOTAL
+    Github Username: 
+    Do you have 2 factor authentication enabled on your GitHub profile: 
+    New hire or rotation:
+
+    Please add them to the following
+    Mailing lists:
+    - concourse@pivotal.io
+    - wing_alert@pivotal.io
+
+    LastPass groups:
+    - shared-concourse
+
+    Sincerely,
+    The Concourse Team
+
 
 # Ask a PM/Anchor
 - Calendars
@@ -39,8 +56,6 @@
     - [ ] Get USB thumb drive
     - [ ] [Reformat as encrypted drive][encrypted-drive]
     - [ ] Create SSH key pair and add to Github account
-- PagerDuty
-    - [ ] Concourse Toronto
 - Readings
     - [ ] bit.ly/concourse-wiki
 - Checklist
