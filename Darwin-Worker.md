@@ -1,11 +1,10 @@
 ### Logging In
 
-1. `ssh pilot@10.80.139.53`
+1. It's the Mac Pro trash can in the Concourse area.
 
 ### Restarting
 
 ```
-cd /Users/pilot/Worker
 sudo pkill concourse
 ./start
 ```
