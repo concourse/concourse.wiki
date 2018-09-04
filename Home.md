@@ -17,7 +17,6 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 
 ## Workers
 
-* [[Windows Worker]]
 * [[Darwin Worker]]
 
 ## Wings Deployment
