@@ -27,6 +27,9 @@
     LastPass groups:
     - shared-concourse
 
+    Salesforce:
+    - https://pivotal.lightning.force.com/lightning/o/Case
+
     Sincerely,
     The Concourse Team
 
@@ -37,6 +40,8 @@
     - [ ] Concourse OOO
 - Github access
     - [ ] concourse/Pivotal team
+- Discord (Alex)
+    - [ ] `pivots` list
 
 # Do yourself/with a pair
 - Accounts
