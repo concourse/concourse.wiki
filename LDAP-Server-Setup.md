@@ -165,17 +165,12 @@ memberUid: user002
 ```
 
 ### Step 5: Run the following command to apply this configuration to your LDAP server:
-`ldapadd -cxWD "cn=admin,dc=wso2,dc=com" -f /Users/pivotal/your-file.ldif`
+`$ ldapadd -cxWD "cn=admin,dc=wso2,dc=com" -f /Users/pivotal/your-file.ldif`
 
 This file contains 2 users, Jane Doe and John Smith, and they are part of a group called 'employees'. Here are the credentials used:
 
-1. John Smith
-username: user001
-password: password
-
-2. Jane Doe
-username: user002
-password: password
+1. John Smith -> username: `user001`, password: `password`
+2. Jane Doe -> username: `user002`, password: `password`
 
 ### Step 6: Configure Concourse to use your LDAP server as an auth provider
 
