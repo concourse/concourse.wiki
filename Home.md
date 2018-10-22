@@ -4,7 +4,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [[Schema Inspection Queries]]
 * [[Resource Guidelines]]
 
-# Team Operations
+## Team Operations
 
 * [[Developer Onboarding Checklist]]
 * [[Developer Offboarding Checklist]]
@@ -27,3 +27,9 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [Logs](https://papertrailapp.com/groups/4943931)
 * [Metrics](https://metrics.concourse.ci/dashboard/db/wings)
 * [[Downtime Procedure]]
+
+## Troubleshooting
+Put any tips or tricks for troubleshooting common issues here.
+
+### Auth (v4.0.0+)
+* [[LDAP Server Setup]]
