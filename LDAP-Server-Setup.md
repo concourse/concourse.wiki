@@ -33,7 +33,7 @@ slapd.conf: The `rootpw` in this file needs to be a SHA. If you use plain-text, 
 $ slappasswd -s your-password
 ```
 
-Use the output of this in the `rootpw` field below:
+Use the output of this in the `rootpw` field below. You will also need this password when running commands on the server:
 
 ```
 #
@@ -198,3 +198,4 @@ These are the LDAP-specific values we used to configure our Concourse with this 
 ### Step 7: Fin
 Go ahead, log in. It should work. Theoretically. If it doesn't, look at [this page](https://github.com/dexidp/dex/blob/master/connector/ldap/ldap.go) for help. We tried.
 
+Footnote: We used [JXplorer](http://jxplorer.org/) to visualize and edit the LDAP server configuration. You may find it useful too.
