@@ -1,10 +1,10 @@
 If you need to test the LDAP configuration you have two options:
 
-# Option 1
+# Hosted LDAP
 
 Use the hosted LDAP server at http://www.forumsys.com/tutorials/integration-how-to/ldap/online-ldap-test-server/
 
-# Option 2
+# Local LDAP
 
 Setup your own LDAP server by following the instructions below:
 
