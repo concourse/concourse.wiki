@@ -4,19 +4,25 @@
 bosh -e prod -d vault ssh vault/0
 ```
 
-2. Put the `vault` package directory under `$PATH` so we don't need to provide the full path every time:
+2. Switch to the super user
+
+```
+sudo su -
+```
+
+3. Put the `vault` package directory under `$PATH` so we don't need to provide the full path every time:
 
 ```sh
 export PATH=/var/vcap/packages/vault:$PATH
 ```
 
-3. Set `VAULT_SKIP_VERIFY=1` so we don't need to specify `tls-skip-verify` all the time:
+4. Set `VAULT_SKIP_VERIFY=1` so we don't need to specify `tls-skip-verify` all the time:
 
 ```sh
 export VAULT_SKIP_VERIFY=1
 ```
 
-4. Confirm that it's working by listing available paths:
+5. Confirm that it's working by listing available paths:
 
 ```sh
 vault list /concourse/main
