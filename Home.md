@@ -1,12 +1,12 @@
 Welcome to the Concourse wiki! We're just getting started, but here we hope to provide things like technical design docs and squishy feely things like our ethos regarding architecture.
 
+* [[Concourse Go Style Guide]]
 * [[Anti Patterns]]
-* [[Schema Inspection Queries]]
 * [[Resource Guidelines]]
 
-## Team Operations
+## (Pivotal Internal) Team Operations
 
-* [[Developer Onboarding Checklist]]
+* [[Dev Onboarding Checklist]]
 * [[Developer Offboarding Checklist]]
 * [[Reimaging Workstations]]
 * [[CredHub]]
@@ -29,7 +29,8 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [[Downtime Procedure]]
 
 ## Troubleshooting
-Put any tips or tricks for troubleshooting common issues here.
+
+* [[Schema Inspection Queries]]
 
 ### Auth (v4.0.0+)
 * [[LDAP Server Setup]]
