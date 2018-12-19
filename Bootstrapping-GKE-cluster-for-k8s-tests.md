@@ -1,4 +1,13 @@
-## configmap length bug -- use a later version of GKE
+## Necessary labels
+
+The tests under `topgun/k8s` depend on having at least two nodes with different labels, indicating different node images:
+
+- a worker with `label=nodeImage=ubuntu`, and
+- a worker with `lalbe=nodeImage=cos`.
+
+This is necessary for testing baggageclaim drivers under different node images.
+
+## ConfigMap length bug -- use a later version of GKE
 
 At the time of writing, the default version of GKE, 1.9.7, has an issue with the helm chart. It seems that the YAML rendered by helm from the templates is too long -- there is some hardcoded limit on the length of a configmap (cf. https://github.com/helm/helm/issues/1413).
 
