@@ -3,7 +3,7 @@
 The tests under `topgun/k8s` depend on having at least two nodes with different labels, indicating different node images:
 
 - a worker with `label=nodeImage=ubuntu`, and
-- a worker with `lalbe=nodeImage=cos`.
+- a worker with `label=nodeImage=cos`.
 
 This is necessary for testing baggageclaim drivers under different node images.
 
