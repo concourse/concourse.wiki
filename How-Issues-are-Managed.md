@@ -11,8 +11,6 @@ features, report bugs, and keep track of the issues that you care about.
 
 ### Classifications
 
-All issues are either an `enhancement` or a `bug`.
-
 #### `enhancement`
 
 This label is applied to issues that are requesting or proposing new
@@ -37,8 +35,6 @@ as soon as there's a clear idea of how to do so.
 
 
 ### Communication
-
-The following labels are meant to convey 
 
 #### `good first issue`
 
