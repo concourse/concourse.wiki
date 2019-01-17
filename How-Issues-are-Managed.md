@@ -117,19 +117,13 @@ has looked at the issue and handled it accordingly (perhaps by replying or just
 adding more descriptive labels).
 
 
-#### `paused`, `accepted`, `rejected`, `documented`
+#### `paused`, `documented`
 
 These labels are applied to issues as part of our development workflow at
 Pivotal.
 
 * `paused` means we started on an issue but had to put it down temporarily to
   work on something more emergent.
-
-* `accepted` means that a (finished) issue has been verified as complete by a
-  product manager.
-
-* `rejected` means that a product manager noticed something wrong with a
-  finished issue and that it needs more work.
 
 * `documented` means we've written release notes (and any additional
   documentation) necessary for the change.
