@@ -11,6 +11,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [[Developer Offboarding Checklist]]
 * [[Reimaging Workstations]]
 * [[CredHub]]
+* [[Adding a new instance to the metrics site]]
 
 ## Releasing
 
