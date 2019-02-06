@@ -46,7 +46,7 @@ preferable to treat this value as the (terse) name of the action being
 performed in proximity to the log - with words separated by `-` -  rather than
 a (more verbose) message.
 
-> eg. `lager.Info("writing-styleguide")` rather than `lager.Info("writing the style guide now")`
+> eg. `lager.Info("write-style-guide")` rather than `lager.Info("writing the style guide now")`
 
 
 ### Provide Valuable Data When Emitting Logs
