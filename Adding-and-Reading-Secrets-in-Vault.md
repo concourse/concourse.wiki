@@ -1,3 +1,5 @@
+# Accessing Vault
+
 1. SSH into the `vault` machine under the `vault` deployment:
 
 ```sh
@@ -16,24 +18,24 @@ sudo su -
 export PATH=/var/vcap/packages/vault:$PATH
 ```
 
-4. Set `VAULT_SKIP_VERIFY=1` so we don't need to specify `tls-skip-verify` all the time:
+4. Set `VAULT_SKIP_VERIFY=1` so we don't need to specify `tls-skip-verify` all the time (vault is local 👍 ):
 
 ```sh
 export VAULT_SKIP_VERIFY=1
 ```
 
-5. Confirm that it's working by listing available paths:
+5. Confirm that it's working by running `vault status` 
 
-```sh
-vault list /concourse/main
-Keys
-----
-concourse/
-images/
-main/
-monitoring-stats/
-prs/
-reconfigure-pipelines/
-resources/
-wings/
-```
+
+# Reading Secrets
+
+Secrets are stored under mount paths, like a directory structure. The structure of these directories is up to the system using Vault, and Concourse's prod case the secrets are stored under `/concourse` ( the [Vault path prefix](https://bosh.io/jobs/atc?source=github.com/concourse/concourse&version=4.2.1#p%3dvault.path_prefix) configuration), with subdirectories of each team name. Under each team path, there are per-pipeline mounts - eg. Concourse's main pipeline secrets live under `/concourse/main/main`
+
+
+* `vault list [path]` 
+ allows the listing of secrets under a path
+* `vault read [path]`
+ will read a secret at a given path
+* `vault write [path] key=value key1=value1 ...`
+ will write a secret at the given path with the contents defined by the `key=value` pairs
+
