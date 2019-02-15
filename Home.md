@@ -5,21 +5,13 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [[Anti Patterns]]
 * [[Resource Guidelines]]
 
-## (Pivotal Internal) Team Operations
+## Troubleshooting
 
-* [[Dev Onboarding Checklist]]
-* [[Developer Offboarding Checklist]]
-* [[Reimaging Workstations]]
-* [[CredHub]]
-* [[Adding a new instance to the metrics site]]
+* [[Schema Inspection Queries]]
 
-## Releasing
+### Auth (v4.0.0+)
 
-* [[Patch Release]]
-
-## Workers
-
-* [[Darwin Worker]]
+* [[LDAP Server Setup]]
 
 ## Wings Deployment
 
@@ -30,9 +22,15 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 * [Metrics](https://metrics.concourse.ci/dashboard/db/wings)
 * [[Downtime Procedure]]
 
-## Troubleshooting
+## (Pivotal Internal) Team Operations
 
-* [[Schema Inspection Queries]]
+* [[Dev Onboarding Checklist]]
+* [[Developer Offboarding Checklist]]
+* [[Reimaging Workstations]]
+* [[CredHub]]
+* [[Adding a new instance to the metrics site]]
+* [[Darwin Worker]]
 
-### Auth (v4.0.0+)
-* [[LDAP Server Setup]]
+## Releasing
+
+* [[Patch Release]]
