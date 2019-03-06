@@ -7,7 +7,7 @@ You can either go directly to it and run it (1), or do it all over SSH (2).
 2. `SSH` into it using the DX261 user and the regular Concourse workstation password:
 
 ```sh
-ssh DX261@DX261
+ssh DX261@DX261.local
 ```
 
 ### Restarting
