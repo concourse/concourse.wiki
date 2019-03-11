@@ -48,6 +48,9 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
 # Do yourself/with a pair
 - Accounts
     - [ ] Github
+      - [ ] Access to Pivotal GitHub org
+        - [ ] add GitHub username to Okta profile
+        - [ ] send Ask ticket asking for access
     - [ ] LastPass
     - [ ] Discourse
     - [ ] Discord (check Discourse for invite)
