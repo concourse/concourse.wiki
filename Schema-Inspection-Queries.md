@@ -1,5 +1,14 @@
 The following queries can be helpful when looking for bottlenecks for slow queries. These are largely not specific to Concourse.
 
+## Show in-flight queries
+
+```sql
+SELECT pid, age(clock_timestamp(), query_start), usename, regexp_replace(query, '[\s\t\n]+', ' ', 'g')
+FROM pg_stat_activity
+WHERE query != '<IDLE>' AND query NOT ILIKE '%pg_stat_activity%'
+ORDER BY age desc;
+```
+
 ## Show the top N slowest queries
 
 ```sql
