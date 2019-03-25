@@ -8,6 +8,7 @@ Welcome to the Concourse wiki! We're just getting started, but here we hope to p
 ## Troubleshooting
 
 * [[Schema Inspection Queries]]
+* [[Taking a Stack Dump]]
 
 ### Auth (v4.0.0+)
 
