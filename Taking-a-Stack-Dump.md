@@ -1,5 +1,3 @@
-# Taking a Stack Dump
-
 If things seem to be "stuck", there may be a smoking gun available in the form of a Goroutine stack dump. This will reveal goroutines that are stuck in suspicious states like `IO wait` and how long they've been stuck in that state.
 
 ## Via the Debug Server
