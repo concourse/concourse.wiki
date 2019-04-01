@@ -54,7 +54,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] LastPass
     - [ ] Discourse
     - [ ] Discord (check Discourse for invite)
-    - [ ] Parrit
+    - [ ] Pair.ist
 - GCP Project owner access
     - [ ] cf-concourse-production
 - Slack Channels
