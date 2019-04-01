@@ -28,6 +28,10 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     If on Concourse PCF:
     - concoursepcf@pivotal.io
 
+    Github Repo's:
+    - https://github.com/pivotal-cf/concourse-wings
+    - https://github.com/pivotal-cf/concourse-support
+
     LastPass groups:
     - shared-concourse
 
