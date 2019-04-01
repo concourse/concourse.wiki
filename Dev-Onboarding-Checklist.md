@@ -46,14 +46,14 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] `pivots` list
 
 # Do yourself/with a pair
-- Accounts
+- Create Accounts for:
     - [ ] Github
       - [ ] Access to Pivotal GitHub org
         - [ ] add GitHub username to Okta profile
         - [ ] send Ask ticket asking for access
     - [ ] LastPass
-    - [ ] Discourse
-    - [ ] Discord (check Discourse for invite)
+    - [ ] [Discourse](https://discuss.concourse-ci.org/)
+    - [ ] [Discord](https://concourse-ci.org/community.html)
     - [ ] Pair.ist
 - GCP Project owner access
     - [ ] cf-concourse-production
