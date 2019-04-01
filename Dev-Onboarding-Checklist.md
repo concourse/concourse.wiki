@@ -25,6 +25,8 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     Mailing lists:
     - concourse@pivotal.io
     - wing_alert@pivotal.io
+    If on Concourse PCF:
+    - concoursepcf@pivotal.io
 
     LastPass groups:
     - shared-concourse
