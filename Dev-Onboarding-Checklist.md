@@ -66,6 +66,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
 - Slack Channels
     - [ ] Pivotal#concourse-private
     - [ ] Pivotal#concourse-wings
+    - [ ] Ask ticket to be added to either `@concourse-oss` or `@concourse-pcf`
 - Dev Setup
     - [ ] .git-authors
 - SSH Keys
