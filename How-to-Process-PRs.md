@@ -14,7 +14,6 @@
 
 * As long as no regressions are introduced elsewhere, it's not the worst thing in the world if we pull in a feature that is a bit hokey or unfinished. More PRs can be submitted later - contributors deserve a feedback loop, too.
 
-
 ## PR Checklist
 
 For each PR, check for the following:
@@ -69,8 +68,7 @@ For each PR, check for the following:
 * Are there any TODOs? As a rule of thumb, they *probably* shouldn't be merged
   in, and definitely shouldn't be merged in without at least discussing it.
 
-
-# Merging
+## Merging
 
 * Go ahead and merge as normal, don't worry about squashing or avoiding a merge commit, but you can if you want.
   * GitHub lets you resolve merge conflicts in the UI, but it can be a bit janky sometimes and makes you resolve it twice (I don't know why).
