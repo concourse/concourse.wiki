@@ -1,4 +1,4 @@
-# General Mindset
+## General Mindset
 
 * Think breadth-first, not depth first. Open a bunch of tabs and start as many conversations as necessary. Most PRs have at least one feedback cycle - it's best to have as many in flight as possible so we don't keep both sides waiting.
 
@@ -15,7 +15,7 @@
 * As long as no regressions are introduced elsewhere, it's not the worst thing in the world if we pull in a feature that is a bit hokey or unfinished. More PRs can be submitted later - contributors deserve a feedback loop, too.
 
 
-# PR Checklist
+## PR Checklist
 
 For each PR, check for the following:
 
