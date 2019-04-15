@@ -45,7 +45,6 @@ For each PR, check for the following:
   * Are there tests that should be added in another repo, e.g. Testflight or TopGun?
 
 * Do the tests pass?
-  * A failed build can be a bad indicator of "working" as sometimes PRs need to be submitted to multiple repos (e.g. `fly`, `atc`, `go-concourse`). Try checking them all out locally and running the tests.
   * If not, was it for a good reason?
     * If so, let them know.
     * If not, what can we do to make us trust the PR pipeline more?
@@ -76,8 +75,6 @@ For each PR, check for the following:
 * Go ahead and merge as normal, don't worry about squashing or avoiding a merge commit, but you can if you want.
   * GitHub lets you resolve merge conflicts in the UI, but it can be a bit janky sometimes and makes you resolve it twice (I don't know why).
   * Feel free to merge via the commandline instructions, too. This could also be a good time for "quick fixes" if you noticed small things that would be OK to fix/clean up without asking.
-* Bump any submodules as necessary in `concourse/concourse`.
-  * You can be kind of lazy about this if you want; I sometimes merge a few and then just run `./scripts/bump; ./scripts/preflight-checklist`.
 * Are there any docs to be updated or written?
   * If so, you don't have to add them right now, you can just add the "needs-docs" label.
 * Are there any BOSH properties or K8s configs that should be added to expose the feature?
