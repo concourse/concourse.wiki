@@ -20,7 +20,7 @@
 ### Internal Ops
 
 * [[Dev Onboarding Checklist]]
-* [[Developer Offboarding Checklist]]
+* [[Dev Offboarding Checklist]]
 * [[Reimaging Workstations]]
 * [[CredHub]]
 * [[Adding a new instance to the metrics site]]

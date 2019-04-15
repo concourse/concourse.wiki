@@ -76,7 +76,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
 - Readings
     - [ ] bit.ly/concourse-wiki
 - Checklist
-    - [ ] Update the [template](/concourse/concourse/wiki/Developer-Onboarding-Checklist) with improvements made
+    - [ ] Update the [template](/concourse/concourse/wiki/Dev-Onboarding-Checklist) with improvements made
 - Customer Knowledge Base
     - [ ] [Brief Overview](https://docs.google.com/presentation/d/16epvauOBHR2yNxh8_9aUgmHYR32r5v7_R-OIWCneY1o/edit?usp=sharing)
     - [ ] [Detailed Overview](https://github.com/pivotal-cf/concourse-support/wiki/Concourse-Customer-Knowledge-Database)
