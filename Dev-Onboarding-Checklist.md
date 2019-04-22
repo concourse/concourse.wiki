@@ -5,9 +5,10 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
 1. Create a New Issue
 1. Use "Dev - Firstname Lastname" for the title
 1. Copy paste the markdown below into the description
+1. Edit as necessary based on OSS/PCF membership
 
 ```markdown
-# File an Ask Ticket (ask-cf@pivotal.io)
+# File an Ask Ticket (ask@pivotal.io)
 
     Hi Ask!
 
@@ -28,7 +29,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     If on Concourse PCF:
     - concoursepcf@pivotal.io
 
-    Github Repo's:
+    Github Repos:
     - https://github.com/pivotal-cf/concourse-wings
     - https://github.com/pivotal-cf/concourse-support
 
@@ -38,20 +39,25 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     Salesforce:
     - https://pivotal.lightning.force.com/lightning/o/Case
 
+    Slack groups:
+    - @concourse-oss
+    If on Concourse PCF:
+    - @concourse-pcf
+
     Sincerely,
     The Concourse Team
 
 
 # Ask a PM/Anchor
-- Calendars
-    - [ ] Concourse
-    - [ ] Concourse OOO
 - Github access
     - [ ] concourse/Pivotal team
 - Discord (Alex)
     - [ ] `pivots` list
 
 # Do yourself/with a pair
+- Calendars
+    - [ ] Concourse
+    - [ ] Concourse OOO
 - Create Accounts for:
     - [ ] Github
       - [ ] Access to Pivotal GitHub org
@@ -66,7 +72,6 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
 - Slack Channels
     - [ ] Pivotal#concourse-private
     - [ ] Pivotal#concourse-wings
-    - [ ] Ask ticket to be added to either `@concourse-oss` or `@concourse-pcf`
 - Dev Setup
     - [ ] .git-authors
 - SSH Keys
