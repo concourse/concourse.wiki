@@ -47,7 +47,6 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     Sincerely,
     The Concourse Team
 
-
 # Ask a PM/Anchor
 - Github access
     - [ ] concourse/Pivotal team
@@ -86,6 +85,8 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] [Brief Overview](https://docs.google.com/presentation/d/16epvauOBHR2yNxh8_9aUgmHYR32r5v7_R-OIWCneY1o/edit?usp=sharing)
     - [ ] [Detailed Overview](https://github.com/pivotal-cf/concourse-support/wiki/Concourse-Customer-Knowledge-Database)
     - [ ] [View Knowledge Base](https://airtable.com/invite/l?inviteId=inv8DTpe5iJ3umLGl&inviteToken=1574a68b15c46990afe771db0970ac53e753c97168258d572773b1bdeaed0f8f)
+- Pagerduty
+    - [ ] Add to the Test Pilot rotation schedule (daily for OSS, weekly anchor for PCF)
 
 [slack]: https://concourseci.slack.com
 [encrypted-drive]: https://github.com/pivotal-legacy/usb-login-scripts
