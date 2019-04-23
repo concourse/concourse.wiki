@@ -1,5 +1,15 @@
 # Accessing Vault
+TL;DR - Just run this:
 
+```sh
+bosh -e prod -d vault ssh vault/0
+sudo su -
+export PATH=/var/vcap/packages/vault:$PATH
+export VAULT_SKIP_VERIFY=1
+vault status
+```
+
+The detailed way: 
 1. SSH into the `vault` machine under the `vault` deployment:
 
 ```sh
@@ -29,15 +39,6 @@ export VAULT_SKIP_VERIFY=1
 vault status
 ``` 
 
-
-Too lazy to copy them line by line?
-
-```sh
-sudo su -
-export PATH=/var/vcap/packages/vault:$PATH
-export VAULT_SKIP_VERIFY=1
-vault status
-```
 ## Reading Secrets
 
 Secrets are stored under mount paths, like a directory structure. The structure of these directories is up to the system using Vault, and Concourse's prod case the secrets are stored under `/concourse` ( the [Vault path prefix](https://bosh.io/jobs/atc?source=github.com/concourse/concourse&version=4.2.1#p%3dvault.path_prefix) configuration), with subdirectories of each team name. Under each team path, there are per-pipeline mounts - eg. Concourse's main pipeline secrets live under `/concourse/main/main`
