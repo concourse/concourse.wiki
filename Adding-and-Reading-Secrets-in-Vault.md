@@ -80,6 +80,7 @@ vaultmv() {
 data=$(mktemp)
 vault read -format=json $1 | jq -r .data > $data
 vault write $2 @<(cat $data)
+rm -f $data
 }
 ```
 
