@@ -88,5 +88,5 @@ rm -f $data
 Then just 
 
 ```bash
-vault mv old/location/of/key new/location/of/key
+vaultmv old/location/of/key new/location/of/key
 ```
