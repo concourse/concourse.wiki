@@ -78,11 +78,11 @@ Source this function in your bash session:
 
 ```bash
 vaultmv() {
-data=$(mktemp)
-vault read -format=json $1 | jq -r .data > $data
-vault write $2 @<(cat $data)
-vault delete $1   # comment this line out to make vaultcp!
-rm -f $data
+  data=$(mktemp)
+  vault read -format=json $1 | jq -r .data > $data
+  vault write $2 @<(cat $data)
+  vault delete $1   # comment this line out to make vaultcp!
+  rm -f $data
 }
 ```
 
