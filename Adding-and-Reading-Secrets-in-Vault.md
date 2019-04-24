@@ -75,7 +75,8 @@ vault write /concourse/main/mypipeline/foo value=@./myfile.txt
 ## Moving Secrets
 
 Source this function in your bash session:
-```
+
+```bash
 vaultmv() {
 data=$(mktemp)
 vault read -format=json $1 | jq -r .data > $data
@@ -84,4 +85,8 @@ rm -f $data
 }
 ```
 
-Then just `vault mv old/location/of/key new/location/of/key`
+Then just 
+
+```bash
+vault mv old/location/of/key new/location/of/key
+```
