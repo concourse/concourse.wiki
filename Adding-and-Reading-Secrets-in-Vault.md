@@ -71,3 +71,16 @@ will write a secret at the given path with the contents defined by the `key=valu
 echo "this is an example" > myfile.txt
 vault write /concourse/main/mypipeline/foo value=@./myfile.txt
 ```
+
+## Moving Secrets
+
+Source this function in your bash session:
+```
+vaultmv() {
+data=$(mktemp)
+vault read -format=json $1 | jq -r .data > $data
+vault write $2 @<(cat $data)
+}
+```
+
+Then just `vault mv old/location/of/key new/location/of/key`
