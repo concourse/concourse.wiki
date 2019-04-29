@@ -26,3 +26,4 @@
 * [[Adding a new instance to the metrics site]]
 * [[Darwin Worker]]
 * [[Wings]]
+* [[SSHing into the Bosh Director]]
