@@ -1,5 +1,3 @@
-# Resource Types
-
 | Resource Type | Maintained By |
 | ------------- | ------------- |
 | [Slack Reading and Posting](https://github.com/jleben/slack-chat-resource) | by [**@jleben**](https://github.com/jleben) |
