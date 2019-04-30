@@ -1,5 +1,21 @@
-| Resource Type | Maintained By |
+The following is a somewhat exhaustive list of resource types that have been developed for Concourse.
+
+We have plans to create a central area to discover these (kinda like Docker Hub) - until that's ready, go ahead and edit this page directly to add your own!
+
+| Resource Type | Maintained By... |
 | ------------- | ------------- |
+| [`git` resource](https://github.com/concourse/git-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`hg` resource](https://github.com/concourse/hg-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`time` resource](https://github.com/concourse/time-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`s3` resource](https://github.com/concourse/s3-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`semver` resource](https://github.com/concourse/semver-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`github-release` resource](https://github.com/concourse/github-release-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`registry-image` resource](https://github.com/concourse/registry-image-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`docker-image` resource](https://github.com/concourse/docker-image-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`pool` resource](https://github.com/concourse/pool-resource) | by [**@concourse**](https://github.com/concourse) |interference or overwork on shared systems.
+| [`cf` resource](https://github.com/concourse/cf-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`bosh-io-release` resource](https://github.com/concourse/bosh-io-release-resource) | by [**@concourse**](https://github.com/concourse) |
+| [`bosh-io-stemcell` resource](https://github.com/concourse/bosh-io-stemcell-resource) | by [**@concourse**](https://github.com/concourse) |
 | [Slack Reading and Posting](https://github.com/jleben/slack-chat-resource) | by [**@jleben**](https://github.com/jleben) |
 | [Slack notifications](https://github.com/cloudfoundry-community/slack-notification-resource) | by [**@cloudfoundry-community**](https://github.com/cloudfoundry-community) |
 | [Github Pull Requests](https://github.com/telia-oss/github-pr-resource) | by [**@telia-oss**](https://github.com/telia-oss) |

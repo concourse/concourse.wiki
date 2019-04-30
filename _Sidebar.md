@@ -11,7 +11,7 @@
 * [[Concourse Go Style Guide]]
 * [[Anti Patterns]]
 
-### Community
+### Community Content
 
 * [[Resource Types]]
 * [[Tutorials]]
