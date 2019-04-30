@@ -11,6 +11,12 @@
 * [[Concourse Go Style Guide]]
 * [[Anti Patterns]]
 
+### Community
+
+* [[Resource Types]]
+* [[Tutorials]]
+* [[Tools]]
+
 ### Troubleshooting
 
 * [[Schema Inspection Queries]]

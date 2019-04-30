@@ -1,0 +1,32 @@
+# Tools
+
+* [Concourse Up](https://github.com/EngineerBetter/concourse-up) by
+  @EngineerBetter. A tool for easily deploying Concourse in a single command.
+
+* [Concourse Helm
+  Chart](https://github.com/kubernetes/charts/tree/master/stable/concourse). The
+  latest stable Helm chart for deploying Concourse into k8s.
+
+* [Concourse Formula](https://github.com/marco-m/concourse-ci-formula) by
+  @marco-m. All-in-one Concourse installation using Vagrant and Virtualbox with
+  S3-compatible storage and Vault secret manager.
+
+* [BUCC](https://github.com/starkandwayne/bucc) by @starkandwayne. The `bucc`
+  command line utility allows for easy bootstrapping of the BUCC stack (BOSH UA
+  Credhub and Concourse). Which is the starting point for many deployments.
+
+* [`ofcourse`](https://github.com/cloudboss/ofcourse) a library and a project
+  skeleton generator for making your own Concourse resources in Go, with an
+  emphasis on testability. Written and maintained by @cloudboss
+
+## Editor Plugins
+
+* [concourse-vis package](https://atom.io/packages/concourse-vis), an **Atom**
+  plugin to preview Concourse pipelines.
+
+* [Concourse CI Pipeline
+  Editor](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-concourse},
+  a **VSCode** plugin to help with editing Concourse pipelines.
+
+* [fly-lint.vim](https://github.com/cappyzawa/fly-lint.vim}, a **Vim** plugin to
+  lint Concourse pipelines
