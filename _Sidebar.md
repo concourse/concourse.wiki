@@ -23,7 +23,7 @@
 * [[Taking a Stack Dump]]
 * [[LDAP Server Setup]]
 
-### Contributor Ops
+### Internal Ops
 
 * [[Dev Onboarding Checklist]]
 * [[Dev Offboarding Checklist]]
