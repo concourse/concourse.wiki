@@ -2,6 +2,7 @@ This table just lists companies who have published information about how they us
 
 | Company | Reference |
 | ------- | --------- |
+| Nasdaq | [A New Way of Deploying .NET Applications at Nasdaq](https://www.youtube.com/watch?v=TvtxNmJZ7ac) |
 | Fidelity | [Draupnir: A Story about Managing Concourse in the Enterprise](https://www.youtube.com/watch?v=CwtnMD0ySJY) |
 | Zipcar | [Concourse All of the Things at All Times](https://www.youtube.com/watch?v=2RfHv8HRJ0Q) |
 | Cerner | [Concourse in the Real World: A Case Study in CI/CD and DevOps](https://content.pivotal.io/concourse/concourse-in-the-real-world-a-case-study-in-ci-cd-and-devops-greg-meyer-bryan-kelly) |
