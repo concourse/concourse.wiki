@@ -17,11 +17,20 @@ The following is a rough assessment of the current focuses of each team.
 
 * **Runtime**: resiliency, backend flexibility (i.e. enabling K8s/Tekton as a backend)
   * stop re-using check containers
-  * introduce 'worker artifact' concept to generalize backend volume lifecycle
+    * introduce 'worker artifact' concept to generalize backend volume lifecycle
   * figure out what to do about btrfs stability issues
 * **UX**: establish a solid ground, UI/UX TLC
   * return of the sidebar
   * refactor driven by features
 * **Core/API**: fixing broken windows in the architecture
-  * decouple the API from the core mechanics
-  * re-implement the scheduler algorithm
+  * Current:
+    * decouple the API from the core mechanics
+      * check queue
+    * introduce a better boundary between core and runtime volume/container lifecycle
+    * re-implement the scheduler algorithm
+      * needs: re-triggering builds
+  * Near-term:
+    * figure out what to do about tokens (max length?)
+  * Long-term:
+    * resources v2 (v3?)
+    * resource composition: spaces, notifications, triggers, etc.
