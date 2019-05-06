@@ -19,11 +19,26 @@ The following is a rough assessment of the current focuses of each team.
   * stop re-using check containers
     * introduce 'worker artifact' concept to generalize backend volume lifecycle
   * figure out what to do about btrfs stability issues
-* **UX**: establish a solid ground, UI/UX TLC
-  * return of the sidebar
-  * refactor driven by features
-* **Core/API**: fixing broken windows in the architecture
-  * Current:
+* **UX**:
+  * Current: UX polish and code due diligence
+    * navigation pathways
+      * return of the sidebar
+      * omni-search for quickly jumping
+      * improve dashboard filtering
+    * responsive design polish (i.e. mobile)
+    * refactor driven by features
+      * removing CSS files in favor of something more testable
+      * extract more testable view abstraction
+      * re-usable set of design abstractions/style guide, e.g. pause button
+      * ...all in service of improving contributability
+  * Near-term:
+    * Build output rendering performance
+    * Build page redesign
+  * Long-term:
+    * Spatial pipeline view
+    * Communication between pipeline operators
+* **Core/API**:
+  * Current: fixing broken windows in the architecture
     * decouple the API from the core mechanics
       * check queue
     * introduce a better boundary between core and runtime volume/container lifecycle
