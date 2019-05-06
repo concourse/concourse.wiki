@@ -15,10 +15,21 @@ We also have the experimental beginnings of a roadmap available in our [Roadmap 
 
 The following is a rough assessment of the current focuses of each team.
 
-* **Runtime**: resiliency, backend flexibility (i.e. enabling K8s/Tekton as a backend)
-  * stop re-using check containers
-    * introduce 'worker artifact' concept to generalize backend volume lifecycle
-  * figure out what to do about btrfs stability issues
+* **Runtime**:
+  * Current: resiliency, backend flexibility (i.e. enabling K8s/Tekton as a backend)
+    * stop re-using check containers
+      * caching between checks
+      * introduce 'artifact' concept to generalize backend volume lifecycle
+    * efficiency improvements
+      * better streaming: compression, parallel streaming, etc.
+    * kubernetes worker backend
+      * inputs/outputs, container images
+  * Near-term:
+    * job scheduling/queueing
+    * figure out what to do about btrfs stability issues
+    * performance/longevity testing
+  * Long-term:
+    * directly embed and use containerd instead of gdn
 * **UX**:
   * Current: UX polish and code due diligence
     * navigation pathways
