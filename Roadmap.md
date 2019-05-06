@@ -10,3 +10,18 @@ In lieu of this document being finished, you can collect information from the fo
   * The [Release page](https://project.concourse-ci.org/release) shows what the 'next' release is for each repo, shows which PRs and issues will be in it.
 
 We also have the experimental beginnings of a roadmap available in our [Roadmap GitHub project](https://github.com/concourse/concourse/projects/13). This may soon be retired in favor of this document.
+
+## Team Focuses
+
+The following is a rough assessment of the current focuses of each team.
+
+* **Runtime**: resiliency, backend flexibility (i.e. enabling K8s/Tekton as a backend)
+  * stop re-using check containers
+  * introduce 'worker artifact' concept to generalize backend volume lifecycle
+  * figure out what to do about btrfs stability issues
+* **UX**: establish a solid ground, UI/UX TLC
+  * return of the sidebar
+  * refactor driven by features
+* **Core/API**: fixing broken windows in the architecture
+  * decouple the API from the core mechanics
+  * re-implement the scheduler algorithm
