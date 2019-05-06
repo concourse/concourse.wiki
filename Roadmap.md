@@ -22,6 +22,7 @@ The following is a rough assessment of the current focuses of each team.
       * introduce 'artifact' concept to generalize backend volume lifecycle
     * efficiency improvements
       * better streaming: compression, parallel streaming, etc.
+      * viral cache propagation on-demand (to minimize network streaming)
     * kubernetes worker backend
       * inputs/outputs, container images
   * Near-term:
