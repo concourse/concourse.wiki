@@ -10,3 +10,4 @@ This table just lists companies who have published information about how they us
 | The Home Depot | [Enterprise CI/CD - Scaling the Build Pipeline](https://content.pivotal.io/concourse/enterprise-ci-cd-scaling-the-build-pipeline-at-home-depot-matt-mackenny) |
 | Verizon | [How to Continuously Deliver Your Platform with Concourse](https://content.pivotal.io/concourse/how-to-continuously-deliver-your-platform-with-concourse-brian-kirkland-ryan-pei) |
 | Altoros | [Continuous delivery with Concourse CI](https://www.youtube.com/watch?v=RyrxImD9aDM) |
+| Yahoo! JAPAN | [Concourse Ops Architecture in Yahoo! JAPAN](https://speakerdeck.com/cappyzawa/concourse-ops-architecture-in-yahoo-japan) |
