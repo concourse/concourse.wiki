@@ -17,6 +17,10 @@ When viewing an individual repo, e.g. [concourse/concourse repo](https://project
 
 The goal of the release view is to burn through all issues/PRs in the "Done" column by adding the appropriate `release/*` label. Once the "To Do" and "Done" tabs are empty, we are ready to ship!
 
+## Where to coordinate & communicate
+
+All release coordination is to be done in the `#contributors` channel on Discord. Be sure to join it!
+
 ## Shipping core resource types
 
 Core resource types must be shipped prior to shipping a Concourse version, as they are currently bundled into the core distribution.
@@ -42,6 +46,10 @@ After each core resource types ships, it will automatically feed into the [main 
 
 ## Shipping Concourse
 
+Once all of the core resource types have been shipped, the next step is to ship Concourse itself.
+
+### Bumping the version
+
 Concourse follows the following versioning scheme, again based on [semver](https://semver.org):
 
 * A **major** bump must be done for backwards-incompatible changes, as per semver.
@@ -55,6 +63,66 @@ Based on the content of the release, determine what type of version bump the rel
 * [`minor` job](https://ci.concourse-ci.org/teams/main/pipelines/concourse/jobs/minor)
 * [`major` job](https://ci.concourse-ci.org/teams/main/pipelines/concourse/jobs/major)
 
-> Note: there is also a [`patch` job](https://ci.concourse-ci.org/teams/main/pipelines/concourse/jobs/patch), but it automatically triggers after each release to ensure we automatically start targeting the next patch version. So you should never have to run it yourself.
+> Note: there is no `patch` job - this is the responsibility of release pipelines which are scoped to their minor version.
 
 Unlike the semver jobs in the resource pipelines, these jobs *only bump the version* - they don't ship Concourse. After the version has been bumped the [`rc` job](https://ci.concourse-ci.org/teams/main/pipelines/concourse/jobs/rc) must run to actually create a candidate version to build build and test. This can take some time, so the semver jobs should be triggered as soon as we know what the next version will be - not when we're just about to ship.
+
+### Writing documentation and release notes
+
+Once the version number is decided, create a GitHub milestone for it if there isn't one already, and add any issues or PRs to the milestone that we want to make sure to release.
+
+At some point, the ["To Do" tab](https://project.concourse-ci.org/release/concourse) should be empty, and we can move on to the ["Done" tab](https://project.concourse-ci.org/release/concourse?tab=1).
+
+For each issue or PR on this tab, the first question to ask is "does this have any impact on users?" - if it doesn't, for example because it's a PR that just changed `ci/` stuff, or if it fixes a bug that was never released in the first place, apply the `release/no-impact` label. This will move it to the [`release/no-impact` tab](https://project.concourse-ci.org/release/concourse?tab=4) where it can be simply ignored.
+
+For the remaining issues/PRs in the "Done" tab, it's time to write release notes and update the documentation. Once *both* are done, apply the `release/documented` label. This will move it to the [`release/documented` tab](https://project.concourse-ci.org/release/concourse?tab=2).
+
+Alternatively, if the issue or PR has user impact but is incredibly boring and not worth noting (this should be infrequent), you can apply the `release/undocumented` label. This way we at least know what things we *didn't* document.
+
+All documentation and release notes are written using the [Booklit](https://vito.github.io/booklit) content authoring system. You may want to consult its documentation for [syntax](https://vito.github.io/booklit/syntax.html) and the [base functionality](https://vito.github.io/booklit/baselit.html).
+
+Additional functions are provided by the [`concourse-docs` plugin](https://github.com/concourse/docs/blob/master/go/docs/plugin.go) - for example, `\ghuser{foo}` for referencing a GitHub user, `\ghissue{123}` and `\ghpr{124}` for referencing issues and PRs, `\ghrelease{v5.0.0}` for referencing a GitHub release, and `\resource{s3}` for linking to a resource repo. These are all commonly used in release notes.
+
+#### Updating the documentation
+
+Documentation lives in the [`concourse/docs` repo](https://github.com/concourse/docs).
+
+Changes should be made to a branch corresponding to the version with the patch portion excluded - e.g. `v5.2`.
+
+Some features may involve writing a *lot* of documentation. Feel free to ping @vito on these issues - we try to have a consistent voice and style throughout the documentation, which can be difficult with a rotating cast.
+
+You may also want to create a pull request for the branch if you want someone to review the changes.
+
+#### Writing release notes
+
+Release notes are kept in the [`concourse/release-notes` repo](https://github.com/concourse/release-notes). Each version has a corresponding file under `lit/(version).lit`. These files are used to render GitHub-flavored Markdown documents which reference the documentation.
+
+Release notes should be written on `master`; there is no branching strategy for this repo.
+
+The structure for a given release note `.lit` file is as follows:
+
+```booklit
+\use-plugin{concourse-docs}
+
+\note{feature,breaking}{
+  Breaking changes go first.
+}
+
+\note{feature}{
+  Super impactful features come second.
+}
+
+\note{fix}{
+  Super impactful fixes come third.
+}
+
+\note{feature}{
+  Minor features come fourth.
+}
+
+\note{fix}{
+  Minor fixes come last.
+}
+```
+
+Release notes can and should reference sections of the documentation by using [`\reference{some-tag}`](https://vito.github.io/booklit/baselit.html#reference). When the Markdown content is generated, these will link to the referenced section at `https://concourse-ci.org`.
