@@ -65,7 +65,6 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] LastPass
     - [ ] [Discourse](https://discuss.concourse-ci.org/)
     - [ ] [Discord](https://concourse-ci.org/community.html)
-    - [ ] Pair.ist
 - GCP Project owner access
     - [ ] cf-concourse-production
 - Slack Channels
