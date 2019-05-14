@@ -25,13 +25,15 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     Please add them to the following
     Mailing lists:
     - concourse@pivotal.io
-    - wing_alert@pivotal.io
     If on Concourse PCF:
     - concoursepcf@pivotal.io
 
-    Github Repos:
+    GitHub Repos:
     - https://github.com/pivotal-cf/concourse-wings
     - https://github.com/pivotal-cf/concourse-support
+
+    GitHub Team:
+    - pivotal-cf/concourse
 
     LastPass groups:
     - shared-concourse
