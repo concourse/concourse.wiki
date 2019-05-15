@@ -23,6 +23,7 @@
 * [[Schema Inspection Queries]]
 * [[Taking a Stack Dump]]
 * [[LDAP Server Setup]]
+* [[Error Messages And What To Do About Them]]
 
 ### Internal Ops
 
