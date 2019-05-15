@@ -12,3 +12,4 @@ This table just lists companies who have published information about how they us
 | Altoros | [Continuous delivery with Concourse CI](https://www.youtube.com/watch?v=RyrxImD9aDM) |
 | Yahoo! JAPAN | [Concourse Ops Architecture in Yahoo! JAPAN](https://speakerdeck.com/cappyzawa/concourse-ops-architecture-in-yahoo-japan) |
 | Varian | [Automating Deployments with Concourse at Varian](https://www.youtube.com/watch?v=1RRZHPlTkXs) |
+| Aptomi | [Run and manage internal CI/CD environments. Upgrade Concourse with Concourse](https://medium.com/aptomi/running-concourse-based-cd-on-azure-kubernetes-89353fde8918) |
