@@ -11,3 +11,4 @@ This table just lists companies who have published information about how they us
 | Verizon | [How to Continuously Deliver Your Platform with Concourse](https://content.pivotal.io/concourse/how-to-continuously-deliver-your-platform-with-concourse-brian-kirkland-ryan-pei) |
 | Altoros | [Continuous delivery with Concourse CI](https://www.youtube.com/watch?v=RyrxImD9aDM) |
 | Yahoo! JAPAN | [Concourse Ops Architecture in Yahoo! JAPAN](https://speakerdeck.com/cappyzawa/concourse-ops-architecture-in-yahoo-japan) |
+| Varian | [Automating Deployments with Concourse at Varian](https://www.youtube.com/watch?v=1RRZHPlTkXs) |
