@@ -7,5 +7,5 @@ That said, to SSH into the BOSH Director:
 ```sh
 lpass show 'Shared-Concourse/Prod GCP Key' --notes > director-private-key
 chmod 0400 director-private-key
-ssh -i director-private-key@bosh.concourse-ci.org
+ssh -i director-private-key bosh@bosh.concourse-ci.org
 ```
