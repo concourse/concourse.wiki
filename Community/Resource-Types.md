@@ -102,6 +102,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Artifactory Resource](https://github.com/spring-io/artifactory-resource) | by [**@spring-io**](https://github.com/spring-io) |
 | [Artifactory Resource](https://github.com/emerald-squad/artifactory-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) |
 | [CF Zero Downtime Resource](https://github.com/emerald-squad/cf-zero-downtime-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) |
+| [CF Flyway Resource](https://github.com/emerald-squad/cf-flyway-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) |
 | [FiaaS Resource](https://github.com/leboncoin/concourse-fiaas-resource) | by [**@leboncoin**](https://github.com/leboncoin) |
 | [IRC notifications](https://github.com/flavorjones/irc-notification-resource) | by [**@flavorjones**](https://github.com/flavorjones) |
 | [PhraseApp Trigger](https://github.com/tenjaa/concourse-phraseapp-resource) | by [**@tenjaa**](https://github.com/tenjaa) |
