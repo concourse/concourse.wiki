@@ -28,12 +28,17 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     If on Concourse PCF:
     - concoursepcf@pivotal.io
 
-    GitHub Repos:
-    - https://github.com/pivotal-cf/concourse-wings
-    - https://github.com/pivotal-cf/concourse-support
+    GitHub organizations (if not present):
+    - https://github.com/pivotal
+    - https://github.com/pivotal-cf
 
-    GitHub Team:
+    GitHub Teams:
+    - pivotal/concourse (If on Concourse PCF, pivotal/concourse-for-pcf)
     - pivotal-cf/concourse
+
+    Shared calendars:
+    - Concourse
+    - Concourse OOO
 
     LastPass groups:
     - shared-concourse
@@ -56,13 +61,12 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] `pivots` list
 
 # Do yourself/with a pair
-- Calendars
-    - [ ] Concourse
-    - [ ] Concourse OOO
+
 - Create Accounts for:
     - [ ] Github
-      - [ ] Access to Pivotal GitHub org
+      - [ ] Access to [Pivotal](https://github.com/pivotal) and [Pivotal-CF](https://github.com/pivotal-cf) GitHub orgs:
         - [ ] add GitHub username to Okta profile
+        - [ ] enable 2FA
         - [ ] send Ask ticket asking for access
     - [ ] LastPass
     - [ ] [Discourse](https://discuss.concourse-ci.org/)
@@ -84,7 +88,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     - [ ] Update the [template](/concourse/concourse/wiki/Dev-Onboarding-Checklist) with improvements made
 - Customer Knowledge Base
     - [ ] [Brief Overview](https://docs.google.com/presentation/d/16epvauOBHR2yNxh8_9aUgmHYR32r5v7_R-OIWCneY1o/edit?usp=sharing)
-    - [ ] [Detailed Overview](https://github.com/pivotal-cf/concourse-support/wiki/Concourse-Customer-Knowledge-Database)
+    - [ ] [Detailed Overview](https://github.com/pivotal/concourse-support/wiki/Concourse-Customer-Knowledge-Database)
     - [ ] [View Knowledge Base](https://airtable.com/invite/l?inviteId=inv8DTpe5iJ3umLGl&inviteToken=1574a68b15c46990afe771db0970ac53e753c97168258d572773b1bdeaed0f8f)
 - Pagerduty
     - [ ] Add to the Test Pilot rotation schedule (daily for OSS, weekly anchor for PCF)
