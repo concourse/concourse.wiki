@@ -31,8 +31,8 @@
   plugin to preview Concourse pipelines.
 
 * [Concourse CI Pipeline
-  Editor](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-concourse},
+  Editor](https://marketplace.visualstudio.com/items?itemName=Pivotal.vscode-concourse),
   a **VSCode** plugin to help with editing Concourse pipelines.
 
-* [fly-lint.vim](https://github.com/cappyzawa/fly-lint.vim}, a **Vim** plugin to
+* [fly-lint.vim](https://github.com/cappyzawa/fly-lint.vim), a **Vim** plugin to
   lint Concourse pipelines
