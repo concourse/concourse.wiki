@@ -132,3 +132,4 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Medium Resource](https://github.com/cappyzawa/medium-resource) | by [**@cappyzawa**](https://github.com/cappyzawa) |
 | [GitHub List Repos](https://github.com/coralogix/eng-concourse-resource-github-list-repos) | by [**@ari-becker**](https://github.com/ari-becker) |
 | [Slack Notifier](https://github.com/mockersf/concourse-slack-notifier) | by [**@mockersf**](https://github.com/mockersf/concourse-slack-notifier) |
+| [Semver Config Resource](https://github.com/brightzheng100/semver-config-concourse-resource) | by [**@brightzheng100**](https://github.com/brightzheng100) |
