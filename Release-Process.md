@@ -126,3 +126,18 @@ The structure for a given release note `.lit` file is as follows:
 ```
 
 Release notes can and should reference sections of the documentation by using [`\reference{some-tag}`](https://vito.github.io/booklit/baselit.html#reference). When the Markdown content is generated, these will link to the referenced section at `https://concourse-ci.org`.
+
+
+## Areas for Improvement
+
+* Each release branch technically is a fork of the `ci/` configuration. This means CI changes made to `master` are typically not reflected in the release branches and vice versa. This can get pretty confusing if e.g. refactoring is done on a release branch and not brought back to `master`.
+  * Is there anything we can do about this? This may be desireable in some situations (e.g. an older release has a different/older build process), but it has resulted in a lot of uncomfortable manual reconciliation between branches. Maybe it's just the maintenance tax we pay for supporting old versions?
+  * Can we extract the tasks and scripts in `ci/` into a separate repo that feeds directly into all pipelines? That way we could at least ensure the tasks are consistent, and any release-specific changes would be only in the pipeline configuration. If we need a different version of a task config for a certain release or branch we could just duplicate it under a new name (e.g. `concourse-build-5.1.x.yml`).
+* We currently have a lot of duplication between the main `concourse` pipeline and each release pipeline. This is further exacerbated by the introduction of branch pipelines.
+  * Can we extract the building and testing parts into a general, semver-free 'branch pipeline' which can be applied to `master`, `release/*`, and all feature branches?
+  * ...and then have some way to just take the 'good' artifacts that came out of this pipeline and ship it? We'd have to re-build the `fly` and `concourse` assets with the version number baked in. Can we trust that our builds are reproducible?
+  * Can we normalize 'drills' as part of this branch pipeline?
+* Can we have a process for beta/pre-releases?
+* Each release note should link its PR. We should have a script or something to make this easier.
+* Pull requests should be auto-added to the appropriate milestone as their `release/*` labels are applied.
+* Pushing the docs shouldn't be part of the release pipelines. A docs pipeline should auto-deploy anything pushed to `master` of `concourse/docs` to `concourse-ci.org`. Documentation changes should be made to branches named after the minor version (e.g. `v5.2`). New minor versions and/or patches for current minor versions should be merged into `master` once the version is shipped.
