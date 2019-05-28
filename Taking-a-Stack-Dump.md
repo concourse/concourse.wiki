@@ -25,3 +25,7 @@ kill -QUIT $pid
 ...where `$pid` should be replaced with whatever the pid is from `ps`.
 
 Note that you'll have to look wherever `stderr` is being redirected in order to collect the stack dump.
+
+## Analyzing Stack Dump
+
+Once dump is ready then you could put it in clipboard and paste it in [swirly](https://vito.github.io/swirly/) for a visualize view of the dump.
