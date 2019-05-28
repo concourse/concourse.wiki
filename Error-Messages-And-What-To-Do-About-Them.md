@@ -5,21 +5,6 @@ This page lists error messages and possible remedies. It is assumed that standar
 * running out of memory or swap
 
 
-# max containers reached
-
-This is seen when...
-
-To resolve do...
-
-
-
-# unknown handle
-
-This is seen when...
-
-To resolve do...
-
-
 # failed to construct client connection: ssh: handshake failed: remote host public key mismatch
 
 ### Overview
@@ -35,3 +20,25 @@ Check this by doing "ssh-keygen -elf tsa_host_key" on the master, and compare wi
 ### Resolution
 
 Put the correct public key on the worker, or the correct private key on the master. If necessary, generate a new key pair: https://concourse-ci.org/concourse-generate-key.html
+
+# rootfs_linux.go preparing rootfs caused "permission denied"
+
+The actual line might be this:
+> May 28 13:53:02 cicd-worker-5 concourse[31512]: {"timestamp":"1559051582.143739462","source":"guardian","message":"guardian.create.create-failed-cleaningup.start","log_level":1,"data":{"cause":"runc run: exit status 1: container_linux.go:344: starting container process caused \"process_linux.go:424: container init caused \\\"rootfs_linux.go:46: preparing rootfs caused \\\\\\\"permission denied\\\\\\\"\\\"\"\n","handle":"aaaaaaaaa-aaaa-aaaa-aaaa-94420d6db781","session":"45.3"}}
+
+
+
+
+# max containers reached
+
+This is seen when...
+
+To resolve do...
+
+
+
+# unknown handle
+
+This is seen when...
+
+To resolve do...
