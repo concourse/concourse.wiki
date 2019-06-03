@@ -51,6 +51,9 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
     If on Concourse PCF:
     - @concourse-pcf
 
+    - get access to pagerduty app in Okta
+
+
     Sincerely,
     The Concourse Team
 
