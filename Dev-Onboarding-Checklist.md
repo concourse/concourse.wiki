@@ -70,7 +70,7 @@ This process is for adding Pivotal Employees to the Concourse team at Pivotal
         - [ ] send Ask ticket asking for access
     - [ ] LastPass
     - [ ] [Discourse](https://discuss.concourse-ci.org/)
-    - [ ] [Discord](https://concourse-ci.org/community.html)
+    - [ ] [Discord](https://discord.gg/MeRxXKW)
 - GCP Project owner access
     - [ ] cf-concourse-production
 - Slack Channels
