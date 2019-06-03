@@ -25,7 +25,7 @@
 * [[LDAP Server Setup]]
 * [[Error Messages And What To Do About Them]]
 
-### Internal Ops
+### Pivotal Employee Ops
 
 * [[Dev Onboarding Checklist]]
 * [[Dev Offboarding Checklist]]
