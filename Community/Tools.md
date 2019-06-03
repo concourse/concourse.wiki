@@ -19,7 +19,7 @@
   and Concourse). Which is the starting point for many deployments.
 
 * [Concourse on AWS ECS](https://github.com/infrablocks/end-to-end-concourse-ci) by
-  [**@InfraBlocks.**](https://github.com/infrablocks.) Infrastructure code to deploy
+  [**@InfraBlocks.**](https://github.com/infrablocks) Infrastructure code to deploy
   Concourse on AWS Elastic Container Service (ECS).
 
 ## Developing Resources
