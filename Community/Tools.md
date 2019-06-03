@@ -18,6 +18,10 @@
   line utility allows for easy bootstrapping of the BUCC stack (BOSH UA Credhub
   and Concourse). Which is the starting point for many deployments.
 
+* [Concourse on AWS ECS](https://github.com/infrablocks/end-to-end-concourse-ci) by
+  [**@InfraBlocks.**](https://github.com/infrablocks.) Infrastructure code to deploy
+  Concourse on AWS Elastic Container Service (ECS).
+
 ## Developing Resources
 
 * [`ofcourse`](https://github.com/cloudboss/ofcourse) is a library and a project
