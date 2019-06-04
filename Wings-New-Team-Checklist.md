@@ -1,6 +1,0 @@
-- [ ] Have the team read over the [Wings page](https://sites.google.com/pivotal.io/concourse/wings?authuser=0)
-- [ ] If interested, tell the team to [sign up here](https://docs.google.com/a/pivotal.io/forms/d/e/1FAIpQLSfdxNvI6bVNxF8Ce9GPw7XdWduLYM55cDv0PKOWcgbNtN-X3Q/viewform?c=0&w=1)
-- [ ] Check the [spreadsheet](https://docs.google.com/spreadsheets/d/1d3lH5pCtPpkwS3TMxOfilag-PFt77ZDyfuXg-qIsKMs/edit#gid=300492118) for new entries
-- [ ] Add onto Wings 
-- [ ] Add contact person to wing_alerts mailing list 
-- [ ] Send welcome e-mail 
