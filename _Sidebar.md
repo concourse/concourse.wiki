@@ -24,10 +24,3 @@
 * [[Taking a Stack Dump]]
 * [[LDAP Server Setup]]
 * [[Error Messages And What To Do About Them]]
-
-### Pivotal Employee Ops
-
-* [[CredHub]]
-* [[Adding a new instance to the metrics site]]
-* [[Darwin Worker]]
-* [[Wings]]
