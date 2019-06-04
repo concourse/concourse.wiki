@@ -27,11 +27,7 @@
 
 ### Pivotal Employee Ops
 
-* [[Dev Onboarding Checklist]]
-* [[Dev Offboarding Checklist]]
-* [[Reimaging Workstations]]
 * [[CredHub]]
 * [[Adding a new instance to the metrics site]]
 * [[Darwin Worker]]
 * [[Wings]]
-* [[SSHing into the Bosh Director]]
