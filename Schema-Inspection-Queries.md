@@ -9,6 +9,16 @@ WHERE query != '<IDLE>' AND query NOT ILIKE '%pg_stat_activity%'
 ORDER BY age desc;
 ```
 
+...grouped by query, showing longest-running time:
+
+```sql
+SELECT count(*), coalesce(max(age(clock_timestamp(), query_start)), '0 seconds'::interval) as age, regexp_replace(query, '[\s\t\n]+', ' ', 'g') as query
+FROM pg_stat_activity 
+WHERE query != '<IDLE>' AND query NOT ILIKE '%pg_stat_activity%' 
+GROUP BY query
+ORDER BY age desc;
+```
+
 ## Show the top N slowest queries
 
 ```sql
