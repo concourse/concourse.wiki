@@ -126,3 +126,11 @@ eg.
 
 eg.
 [`skymarshal/dexserver.NewDexServer`](https://github.com/concourse/concourse/blob/b216f374dd1fe7824d271418ce0035c44d50cbf0/skymarshal/dexserver/dexserver.go#L28)
+
+### Timestamps
+
+*TL;DR* In Concourse Go, try use type `time.Time` for timestamps. In Postgresql, define timestamp type of data with `timestamp with time zone`.
+
+- `time.Time` allows direct conversion while parsing `int64` to `time.Time` needs error handling.
+- `timestamp with time zone` allows the value to be rendered as a local time in the client. It will store local time if time zone offset is specified otherwise it will use the time of Postgres session, which means when interpreted on client the value 
+- `timestamp` without a time zone will store the value in UTC. Even with time zone offset specified when saving it will still strip out that time zone information, which makes it less flexible and shifting the responsibility of figuring out correct time zone to client. 
