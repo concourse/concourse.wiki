@@ -135,3 +135,4 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Slack Notifier](https://github.com/mockersf/concourse-slack-notifier) | by [**@mockersf**](https://github.com/mockersf/concourse-slack-notifier) |
 | [Semver Config Resource](https://github.com/brightzheng100/semver-config-concourse-resource) | by [**@brightzheng100**](https://github.com/brightzheng100) |
 | [Deploygate Resource](https://github.com/YuukiARIA/concourse-deploygate-resource) | by [**@YuukiARIA**](https://github.com/YuukiARIA) |
+| [Romver Resource](https://github.com/cappyzawa/romver-resource) | by [**@cappyzawa**](https://github.com/cappyzawa) |
