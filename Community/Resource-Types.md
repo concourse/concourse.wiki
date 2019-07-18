@@ -136,3 +136,4 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Semver Config Resource](https://github.com/brightzheng100/semver-config-concourse-resource) | by [**@brightzheng100**](https://github.com/brightzheng100) |
 | [Deploygate Resource](https://github.com/YuukiARIA/concourse-deploygate-resource) | by [**@YuukiARIA**](https://github.com/YuukiARIA) |
 | [Romver Resource](https://github.com/cappyzawa/romver-resource) | by [**@cappyzawa**](https://github.com/cappyzawa) |
+| [RocketChat Notification Resource](https://github.com/michaellihs/rocketchat-notification-resource) | by [**@michaellihs**](https://github.com/michaellihs) | 
