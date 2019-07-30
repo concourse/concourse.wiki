@@ -8,7 +8,7 @@ A description of each team can be found under our [organization-wide projects](h
 
 ## Cadet for triaging
 
-The [Project website](https://project.concourse-ci.org/) is used for a couple of things:
+The [Project website](https://project.concourse-ci.org/) (powered by [Cadet](https://github.com/vito/cadet)) is used for a couple of things:
 
 * The [Issue graph](https://project.concourse-ci.org/graph) is a bird's eye view of all GitHub issues and how they're related to one another. This is used to identify and visualize related problem spaces. This ultimately feeds into our product planning.
 * The [Release page](https://project.concourse-ci.org/release) shows what the 'next' release is for each repo and shows which PRs and issues will be in it.
