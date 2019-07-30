@@ -1,63 +1,15 @@
-# TODO
+Check out the [Roadmap project](https://github.com/concourse/concourse/projects/21) for a bird's eye view of our plans for Concourse. This project board is always up-to-date and reflects the roadmap for each team.
 
-This is a placeholder for a broader view into our strategy for Concourse, probably for a given year at a time.
+A description of each team can be found under our [organization-wide projects](https://github.com/orgs/concourse/projects).
 
-In lieu of this document being finished, you can collect information from the following sources:
+## Milestones for release planning
 
-* [Milestones](https://github.com/concourse/concourse/milestones), which on occasion have estimated due dates.
-* Our [Project website](https://project.concourse-ci.org/), which shows all of our backlogs.
-  * The [Issue graph](https://project.concourse-ci.org/graph) is a bird's eye view of all GitHub issues and how they're related to one another. This is used to identify and visualize related 'problem spaces', which ultimately feeds into our product planning.
-  * The [Release page](https://project.concourse-ci.org/release) shows what the 'next' release is for each repo, shows which PRs and issues will be in it.
+[Milestones](https://github.com/concourse/concourse/milestones) are used to plan what goes into each release, but they aren't the driving force behind our roadmap. On occasion there will be estimated release dates, but in general we don't do deadline-based or version-number-centric planning, except for breaking changes or substantial features which may result in a major version bump. Instead we deliver features as soon as they're ready, and try to be in a position where we can ship whatever we've finished whenever we want.
 
-We also have the experimental beginnings of a roadmap available in our [Roadmap GitHub project](https://github.com/concourse/concourse/projects/13). This may soon be retired in favor of this document.
+## Cadet for triaging
 
-## Team Focuses
+The [Project website](https://project.concourse-ci.org/) is used for a couple of things:
 
-The following is a rough assessment of the current focuses of each team.
-
-* **Runtime**:
-  * Current: resiliency, backend flexibility (i.e. enabling K8s/Tekton as a backend)
-    * stop re-using check containers
-      * caching between checks
-      * introduce 'artifact' concept to generalize backend volume lifecycle
-    * efficiency improvements
-      * better streaming: compression, parallel streaming, etc.
-      * viral cache propagation on-demand (to minimize network streaming)
-    * kubernetes worker backend
-      * inputs/outputs, container images
-  * Near-term:
-    * job scheduling/queueing
-    * figure out what to do about btrfs stability issues
-    * performance/longevity testing
-  * Long-term:
-    * directly embed and use containerd instead of gdn
-* **UX**:
-  * Current: UX polish and code due diligence
-    * navigation pathways
-      * return of the sidebar
-      * omni-search for quickly jumping
-      * improve dashboard filtering
-    * responsive design polish (i.e. mobile)
-    * refactor driven by features
-      * removing CSS files in favor of something more testable
-      * extract more testable view abstraction
-      * re-usable set of design abstractions/style guide, e.g. pause button
-      * ...all in service of improving contributability
-  * Near-term:
-    * Build output rendering performance
-    * Build page redesign
-  * Long-term:
-    * Spatial pipeline view
-    * Communication between pipeline operators
-* **Core/API**:
-  * Current: fixing broken windows in the architecture
-    * decouple the API from the core mechanics
-      * check queue
-    * introduce a better boundary between core and runtime volume/container lifecycle
-    * re-implement the scheduler algorithm
-      * needs: re-triggering builds
-  * Near-term:
-    * figure out what to do about tokens (max length?)
-  * Long-term:
-    * resources v2 (v3?)
-    * resource composition: spaces, notifications, triggers, etc.
+* The [Issue graph](https://project.concourse-ci.org/graph) is a bird's eye view of all GitHub issues and how they're related to one another. This is used to identify and visualize related problem spaces. This ultimately feeds into our product planning.
+* The [Release page](https://project.concourse-ci.org/release) shows what the 'next' release is for each repo and shows which PRs and issues will be in it.
+* The [Archive page](https://project.concourse-ci.org/archive) provides a mailing list archive style view that makes it easy to check in on GitHub community activity across all issues and repositories.
