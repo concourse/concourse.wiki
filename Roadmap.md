@@ -2,6 +2,8 @@ Check out the [Roadmap project](https://github.com/concourse/concourse/projects/
 
 A description of each team can be found under our [organization-wide projects](https://github.com/orgs/concourse/projects).
 
+Substantial updates to our roadmap will also be posted under the [Roadmap tag on our blog](https://blog.concourse-ci.org/tag/roadmap/).
+
 ## Milestones for release planning
 
 [Milestones](https://github.com/concourse/concourse/milestones) are used to plan what goes into each release, but they aren't the driving force behind our roadmap. On occasion there will be estimated release dates, but in general we don't do deadline-based or version-number-centric planning, except for breaking changes or substantial features which may result in a major version bump. Instead we deliver features as soon as they're ready, and try to be in a position where we can ship whatever we've finished whenever we want.
