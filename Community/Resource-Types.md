@@ -111,7 +111,6 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Launchpad PPA packages](https://github.com/seveas/concourse-ppa-resource) | by [**@seveas**](https://github.com/seveas) |
 | [Fedora COPR packages](https://github.com/seveas/concourse-copr-resource) | by [**@seveas**](https://github.com/seveas) |
 | [Google Hangouts Notification Resource](https://github.com/CloudInn/concourse-hangouts-resource) | by [**@CloudInn**](https://github.com/CloudInn) |
-| [Yahoo! Weather Resource](https://github.com/kehrlann/weather-resource) | by [**@Kehrlann**](https://github.com/Kehrlann) |
 | [Slack build alerts](https://github.com/arbourd/concourse-slack-alert-resource) | by [**@arbourd**](https://github.com/arbourd) |
 | [Spring Initializr Resource](https://github.com/jghiloni/spring-initializr-resource) | by [**@jghiloni**](https://github.com/jghiloni) |
 | [HTTP Resource](https://github.com/aequitas/concourse-http-resource) | by [**@aequitas**](https://github.com/aequitas) |
