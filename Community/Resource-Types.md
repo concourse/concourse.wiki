@@ -98,7 +98,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [SonarQube Notifier](https://github.com/elgohr/concourse-sonarqube-notifier) | by [**@elgohr**](https://github.com/elgohr) |
 | [Blackduck](https://github.com/elgohr/concourse-blackduck) | by [**@elgohr**](https://github.com/elgohr) |
 | [Metadata resource](https://github.com/swce/metadata-resource) | by [**@swce**](https://github.com/swce) |
-| [Spinnaker Resource](https://github.com/pivotal-cf/spinnaker-resource) | by [**@pivotal-cf**](https://github.com/pivotal-cf) |
+| [Spinnaker Resource](https://github.com/pivotal/spinnaker-resource) | by [**@pivotal-cf**](https://github.com/pivotal) |
 | [New Relic Deploy Resource](https://github.com/crstamps2/newrelic-deploy-resource) | by [**@crstamps2**](https://github.com/crstamps2) |
 | [Artifactory Resource](https://github.com/spring-io/artifactory-resource) | by [**@spring-io**](https://github.com/spring-io) |
 | [Artifactory Resource](https://github.com/emerald-squad/artifactory-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) |
