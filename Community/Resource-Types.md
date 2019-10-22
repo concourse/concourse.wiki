@@ -138,4 +138,5 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [RocketChat Notification Resource](https://github.com/michaellihs/rocketchat-notification-resource) | by [**@michaellihs**](https://github.com/michaellihs) |
 | [PCF Ops Manager Installations](https://github.com/pjk25/concourse-opsman-installations-resource) | by [**@pjk25**](https://github.com/pjk25) | 
 | [aliyun-oss](https://github.com/gugegev5/concourse-aliyun-oss-resource) | by [**@gugegev5**](https://github.com/gugegev5) | 
-| [Maven Stage](https://github.com/lorands/maven-stage-resource) | by [**@lorands**](https://github.com/lorands) | 
+| [Maven Stage](https://github.com/lorands/maven-stage-resource) | by [**@lorands**](https://github.com/lorands) 
+| [weblate wlc commands](https://github.com/cioplenu/concourse-weblate-resource) | by [**@cioplenu**](https://github.com/cioplenu) | 
