@@ -141,3 +141,12 @@ Release notes can and should reference sections of the documentation by using [`
 * Each release note should link its PR. We should have a script or something to make this easier.
 * Pull requests should be auto-added to the appropriate milestone as their `release/*` labels are applied.
 * Pushing the docs shouldn't be part of the release pipelines. A docs pipeline should auto-deploy anything pushed to `master` of `concourse/docs` to `concourse-ci.org`. Documentation changes should be made to branches named after the minor version (e.g. `v5.2`). New minor versions and/or patches for current minor versions should be merged into `master` once the version is shipped.
+
+## Release Anchor Responsibilities
+
+- [ ] Create a milestone if it doesn't exist: https://github.com/concourse/concourse/milestones
+- [ ] Tag all PRs that are going into the release with the milestone
+- [ ] Make sure all PRs are documented with a release note, and corresponding Concourse docs if it's user-facing. Grab those release notes and consolidate them into a new file with the release version, e.g. `release-note/v5.7.1.md`. Be aware that a release note might have already been written by whoever merged the PR in `release-notes/latest.md`.
+- [ ] Find or create a release branch in the format `release/{minor line}`, e.g. `release/5.7.x`. Patch releases don't get their own branch.
+- [ ] When all PRs have passed automated tests and merged into master, compose a new PR containing only the commits that should land in the release branch. Open a PR to merge those changes into the release branch.
+- [ ] Do some pipeline stuff to publish the actual release....
