@@ -144,9 +144,10 @@ Release notes can and should reference sections of the documentation by using [`
 
 ## Release Anchor Responsibilities
 
+- [ ] If you're unsure about what is going into this release and/or what minor line it should be part of, check with Scott, Alex, and track anchors!
 - [ ] Create a milestone if it doesn't exist: https://github.com/concourse/concourse/milestones
 - [ ] Tag all PRs that are going into the release with the milestone
-- [ ] Make sure all PRs are documented with a release note, and corresponding Concourse docs if it's user-facing. Grab those release notes and consolidate them into a new file with the release version, e.g. `release-note/v5.7.1.md`. Be aware that a release note might have already been written by whoever merged the PR in `release-notes/latest.md`.
+- [ ] **Release notes**: Make sure all PRs are documented with a release note, and corresponding Concourse docs if it's user-facing. Grab those release notes and consolidate them into a new file with the release version, e.g. `release-note/v5.7.1.md`. Be aware that a release note might have already been written by whoever merged the PR in `release-notes/latest.md`. [Cadet's release page](https://project.concourse-ci.org/release) also contains a helpful overview of everything that's been tagged so far by the team.
 - [ ] Find or create a release branch in the format `release/{minor line}`, e.g. `release/5.7.x`. Patch releases don't get their own branch.
 - [ ] When all PRs have passed automated tests and merged into master, compose a new PR containing only the commits that should land in the release branch. Open a PR to merge those changes into the release branch.
 - [ ] Do some pipeline stuff to publish the actual release....
