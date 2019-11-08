@@ -22,6 +22,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [GitLab Merge Requests](https://github.com/swisscom/gitlab-merge-request-resource) | by [**@swisscom**](https://github.com/swisscom) |
 | [OpenStack Swift](https://github.com/sapcc/concourse-swift-resource) | by [**@sapcc**](https://github.com/sapcc) |
 | [Key Value resource](https://github.com/swce/keyval-resource) | by [**@swce**](https://github.com/swce) |
+| [Key Value resource](https://github.com/moredhel/keyval-resource) | by [**@moredhel**](https://github.com/moredhel) |
 | [Flowdock notifications](https://github.com/starkandwayne/flowdock-concourse-notification-resource) | by [**@starkandwayne**](https://github.com/starkandwayne) |
 | [Email](https://github.com/pivotal-cf/email-resource) | by [**@pivotal-cf**](https://github.com/pivotal-cf) |
 | [Formatted Email](https://github.com/santoshjpawar/concourse-email-notification) | by [**@santoshjpawar**](https://github.com/santoshjpawar) |
