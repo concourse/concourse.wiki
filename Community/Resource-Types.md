@@ -141,3 +141,4 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [aliyun-oss](https://github.com/gugegev5/concourse-aliyun-oss-resource) | by [**@gugegev5**](https://github.com/gugegev5) | 
 | [Maven Stage](https://github.com/lorands/maven-stage-resource) | by [**@lorands**](https://github.com/lorands) 
 | [weblate wlc commands](https://github.com/cioplenu/concourse-weblate-resource) | by [**@cioplenu**](https://github.com/cioplenu) | 
+| [HipChat Notification Resource](https://github.com/jgriff/hipchat-notification-resource) | by [**@jgriff**](https://github.com/jgriff) | 
