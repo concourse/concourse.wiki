@@ -33,7 +33,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [BOSH Config: cloud-config and runtime-config](https://github.com/EMC-Dojo/bosh-config-resource) | by [**@EMC-Dojo**](https://github.com/EMC-Dojo) |
 | [BOSH Release](https://github.com/dpb587/bosh-release-resource) | by [**@dpb587**](https://github.com/dpb587) |
 | [Pool Trigger](https://github.com/cfmobile/pool-trigger-resource) | by [**@sfmobile**](https://github.com/sfmobile) |
-| [Pivotal Network](https://github.com/pivotal-cf-experimental/pivnet-resource) | by [**@pivotal-cf-experimental**](https://github.com/pivotal-cf-experimental) |
+| [Pivotal Network (Pivnet)](https://github.com/pivotal-cf/pivnet-resource) | by [**@pivotal-cf**](https://github.com/pivotal-cf) |
 | [FTP](https://github.com/aequitas/concourse-ftp-resource) | by [**@aequitas**](https://github.com/aequitas) |
 | [lftp, access resources via ftp, http, sftp and fish](https://github.com/openSUSE/lftp-concourse-resource) | by [**@openSUSE**](https://github.com/openSUSE) |
 | [Cloudformation](https://github.com/pivotal-cf-experimental/cloudformation-resource) | by [**@pivotal-cf-experimental**](https://github.com/pivotal-cf-experimental) |
