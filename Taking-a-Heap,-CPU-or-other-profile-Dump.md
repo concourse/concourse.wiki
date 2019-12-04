@@ -8,7 +8,8 @@ This can be analyzed using;
 
 
 # Tips
-For [MemStats](https://golang.org/pkg/runtime/#MemStats), open the `DUMP_FILE` with a text editor and look at the `# runtime.MemStats` section. This is only available when passing the `debug=1` query param to the pprof endpoint.
+- For [MemStats](https://golang.org/pkg/runtime/#MemStats), open the `DUMP_FILE` with a text editor and look at the `# runtime.MemStats` section. This is only available when passing the `debug=1` query param to the pprof endpoint.
+- `go tool pprof` has `-diff_base` and `-base` to compare profiles
 
 # Resources
 - [Net pprof](https://golang.org/pkg/net/http/pprof/)
