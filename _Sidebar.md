@@ -22,6 +22,7 @@
 
 * [[Schema Inspection Queries]]
 * [[Taking a Stack Dump]]
+* [[Taking a Heap, CPU or other profile Dump]]
 * [[LDAP Server Setup]]
 * [[Error Messages And What To Do About Them]]
 
