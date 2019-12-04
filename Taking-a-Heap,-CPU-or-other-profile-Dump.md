@@ -9,3 +9,7 @@ This can be analyzed using;
 
 # Tips
 For [MemStats](https://golang.org/pkg/runtime/#MemStats), open the `DUMP_FILE` with a text editor and look at the `# runtime.MemStats` section. This is only available when passing the `debug=1` query param to the pprof endpoint.
+
+# Resources
+[Net pprof](https://golang.org/pkg/net/http/pprof/)
+[Primer on pprof by JE](https://jvns.ca/blog/2017/09/24/profiling-go-with-pprof/)
