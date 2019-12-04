@@ -28,4 +28,4 @@ Note that you'll have to look wherever `stderr` is being redirected in order to 
 
 ## Analyzing Stack Dump
 
-Once dump is ready then you could put it in clipboard and paste it in [swirly](https://vito.github.io/swirly/) for a visualize view of the dump.
+Once dump is ready then you could put it in clipboard and paste it in [swirly](https://vito.github.io/swirly/) for a visualized view of the dump.
