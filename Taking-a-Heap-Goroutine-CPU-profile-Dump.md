@@ -1,0 +1,11 @@
+To analyze the one of the pprof profiles available for Go for Concourse we can leverage `http://127.0.0.1:8079/debug/pprof` endpoint
+
+For example to get a heap dump, run;
+`curl http://localhost:8079/debug/pprof/heap?debug=1 > DUMP_FILE` 
+
+This can be analyzed using;
+`go tool pprof -http :SOME_PORT_NUMBER PATH_TO_DUMP_FILE`
+
+
+# Tips
+For [MemStats](https://golang.org/pkg/runtime/#MemStats), open the `DUMP_FILE` with a text editor and look at the `# runtime.MemStats` section. This is only available when passing the `debug=1` query param to the pprof endpoint.
