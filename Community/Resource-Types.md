@@ -12,7 +12,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [`github-release` resource](https://github.com/concourse/github-release-resource) | by [**@concourse**](https://github.com/concourse) | `github-circle` |
 | [`registry-image` resource](https://github.com/concourse/registry-image-resource) | by [**@concourse**](https://github.com/concourse) | `docker` |
 | [`docker-image` resource](https://github.com/concourse/docker-image-resource) | by [**@concourse**](https://github.com/concourse) | `docker` |
-| [`pool` resource](https://github.com/concourse/pool-resource) | by [**@concourse**](https://github.com/concourse) |interference or overwork on shared systems.
+| [`pool` resource](https://github.com/concourse/pool-resource) | by [**@concourse**](https://github.com/concourse) | | interference or overwork on shared systems.
 | [`cf` resource](https://github.com/concourse/cf-resource) | by [**@concourse**](https://github.com/concourse) | |
 | [`bosh-io-release` resource](https://github.com/concourse/bosh-io-release-resource) | by [**@concourse**](https://github.com/concourse) | |
 | [`bosh-io-stemcell` resource](https://github.com/concourse/bosh-io-stemcell-resource) | by [**@concourse**](https://github.com/concourse) | |
