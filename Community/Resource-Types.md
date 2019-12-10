@@ -8,7 +8,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [`hg` resource](https://github.com/concourse/hg-resource) | by [**@concourse**](https://github.com/concourse) | | 
 | [`time` resource](https://github.com/concourse/time-resource) | by [**@concourse**](https://github.com/concourse) | `timer` |
 | [`s3` resource](https://github.com/concourse/s3-resource) | by [**@concourse**](https://github.com/concourse) | |
-| [`semver` resource](https://github.com/concourse/semver-resource) | by [**@concourse**](https://github.com/concourse) | |
+| [`semver` resource](https://github.com/concourse/semver-resource) | by [**@concourse**](https://github.com/concourse) | `pound-box` |
 | [`github-release` resource](https://github.com/concourse/github-release-resource) | by [**@concourse**](https://github.com/concourse) | `github-circle` |
 | [`registry-image` resource](https://github.com/concourse/registry-image-resource) | by [**@concourse**](https://github.com/concourse) | `docker` |
 | [`docker-image` resource](https://github.com/concourse/docker-image-resource) | by [**@concourse**](https://github.com/concourse) | `docker` |
@@ -66,7 +66,7 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Telegram](https://github.com/carlo-colombo/telegram-resource) | by [**@carlo-colombo**](https://github.com/carlo-colombo) | |
 | [Telegram](https://github.com/Cuttlerat/concourse-telegram-resource) | by [**@Cuttlerat**](https://github.com/Cuttlerat) | |
 | [Google Cloud Storage](https://github.com/frodenas/gcs-resource) | by [**@frodenas**](https://github.com/frodenas) | |
-| [Fly](https://github.com/troykinsella/concourse-fly-resource) | by [**@troykinsella**](https://github.com/troykinsella) | |
+| [Fly](https://github.com/troykinsella/concourse-fly-resource) | by [**@troykinsella**](https://github.com/troykinsella) | `concourse-ci` |
 | [Kubernetes](https://github.com/jcderr/concourse-kubernetes-resource) | by [**@jcderr**](https://github.com/jcderr) | |
 | [Kubernetes](https://github.com/zlabjp/kubernetes-resource) | by [**@zlabjp**](https://github.com/zlabjp) | |
 | [K8s-Kubernetes](https://github.com/srinivasa-vasu/concourse-k8s) | by [**@srinivasa-vasu**](https://github.com/srinivasa-vasu) | |
@@ -95,14 +95,14 @@ We have plans to create a central area to discover these (kinda like Docker Hub)
 | [Trigger jobs using Slack](https://github.com/ahelal/bender) | by [**@ahelal**](https://github.com/ahelal) | |
 | [Hashicorp Releases](https://github.com/starkandwayne/hashicorp-release-resource) | by [**@starkandwayne**](https://github.com/starkandwayne) | |
 | [Pushover notifications](https://github.com/redfactorlabs/concourse-pushover-resource) | by [**@redfactorlabs**](https://github.com/redfactorlabs) | |
-| [SonarQube static code analysis](https://github.com/cathive/concourse-sonarqube-resource) | by [**@cathive**](https://github.com/cathive) | |
-| [SonarQube Notifier](https://github.com/elgohr/concourse-sonarqube-notifier) | by [**@elgohr**](https://github.com/elgohr) | |
+| [SonarQube static code analysis](https://github.com/cathive/concourse-sonarqube-resource) | by [**@cathive**](https://github.com/cathive) | `cube-scan` |
+| [SonarQube Notifier](https://github.com/elgohr/concourse-sonarqube-notifier) | by [**@elgohr**](https://github.com/elgohr) | `cube-scan` |
 | [Blackduck](https://github.com/elgohr/concourse-blackduck) | by [**@elgohr**](https://github.com/elgohr) | |
 | [Metadata resource](https://github.com/swce/metadata-resource) | by [**@swce**](https://github.com/swce) | |
 | [Spinnaker Resource](https://github.com/pivotal/spinnaker-resource) | by [**@pivotal-cf**](https://github.com/pivotal) | |
 | [New Relic Deploy Resource](https://github.com/crstamps2/newrelic-deploy-resource) | by [**@crstamps2**](https://github.com/crstamps2) | |
-| [Artifactory Resource](https://github.com/spring-io/artifactory-resource) | by [**@spring-io**](https://github.com/spring-io) | |
-| [Artifactory Resource](https://github.com/emerald-squad/artifactory-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) | |
+| [Artifactory Resource](https://github.com/spring-io/artifactory-resource) | by [**@spring-io**](https://github.com/spring-io) | `database` |
+| [Artifactory Resource](https://github.com/emerald-squad/artifactory-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) | `database` |
 | [CF Zero Downtime Resource](https://github.com/emerald-squad/cf-zero-downtime-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) | |
 | [CF Flyway Resource](https://github.com/emerald-squad/cf-flyway-resource) | by [**@emerald-squad**](https://github.com/emerald-squad) | |
 | [FiaaS Resource](https://github.com/leboncoin/concourse-fiaas-resource) | by [**@leboncoin**](https://github.com/leboncoin) | |
