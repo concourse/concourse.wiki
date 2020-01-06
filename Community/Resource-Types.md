@@ -1,3 +1,5 @@
+### 🔔🔔 Attention: this wiki page is being deprecated, please submit your resource here: https://github.com/concourse-resource-types
+
 The following is a somewhat exhaustive list of resource types that have been developed for Concourse.
 
 We have plans to create a central area to discover these (kinda like Docker Hub) - until that's ready, go ahead and edit this page directly to add your own!
