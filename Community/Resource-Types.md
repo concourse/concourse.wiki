@@ -1,4 +1,4 @@
-### 🔔🔔 Attention: this wiki page is being deprecated, please submit your resource here: https://github.com/concourse-resource-types
+### 🔔🔔 Attention: this wiki page is being deprecated, please submit your resource here: https://github.com/concourse/resource-types
 
 The following is a somewhat exhaustive list of resource types that have been developed for Concourse.
 
