@@ -41,7 +41,7 @@ For each PR, check for the following:
   * If there are no tests, have we enabled them to write the tests?
     * If so, ask them to write tests and apply the "needs-tests" label.
     * If not, consider merging anyway and think about how we could improve this. We don't want to force people to come up with their own testing strategy.
-  * Are there tests that should be added in another repo, e.g. Testflight or TopGun?
+  * Are there tests that should be added in a broader context, e.g. Testflight or TopGun?
 
 * Do the tests pass?
   * If not, was it for a good reason?
