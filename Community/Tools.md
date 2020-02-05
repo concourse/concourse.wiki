@@ -22,6 +22,10 @@
   [**@InfraBlocks.**](https://github.com/infrablocks) Infrastructure code to deploy
   Concourse on AWS Elastic Container Service (ECS).
 
+## Configuration management
+
+* [`terraform-provider-concourse`](https://github.com/alphagov/terraform-provider-concourse) is a [Terraform provider](https://www.terraform.io/docs/providers/index.html) for managing Concourse pipelines and teams.
+
 ## Developing Resources
 
 * [`ofcourse`](https://github.com/cloudboss/ofcourse) is a library and a project
