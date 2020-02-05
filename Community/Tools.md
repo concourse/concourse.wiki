@@ -29,9 +29,11 @@
   emphasis on testability. Written and maintained by
   [**@cloudboss**](https://github.com/cloudboss)
 
-## Linters
+## Linters and validators
 
 * [`pipecleaner`](https://github.com/alphagov/paas-cf/tree/master/tools/pipecleaner) is a command line tool for linting Concourse pipelines and tasks.
+
+* [`dhall-concourse`](https://github.com/akshaymankar/dhall-concourse) is a tool for type checking Concourse pipelines using [the Dhall configuration language](https://github.com/dhall-lang/dhall-lang)
 
 ## Editor Plugins
 
