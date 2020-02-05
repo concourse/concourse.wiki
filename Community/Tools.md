@@ -29,6 +29,10 @@
   emphasis on testability. Written and maintained by
   [**@cloudboss**](https://github.com/cloudboss)
 
+## Linters
+
+* [`pipecleaner`](https://github.com/alphagov/paas-cf/tree/master/tools/pipecleaner) is a command line tool for linting Concourse pipelines and tasks.
+
 ## Editor Plugins
 
 * [concourse-vis package](https://atom.io/packages/concourse-vis), an **Atom**
