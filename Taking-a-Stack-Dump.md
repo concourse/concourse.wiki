@@ -4,8 +4,14 @@ If things seem to be "stuck", there may be a smoking gun available in the form o
 
 This can be acquired by hopping on the machine running the `web` node and curling the following endpoint:
 
+**Web**
 ```
 http://127.0.0.1:8079/debug/pprof/goroutine?debug=2
+```
+
+**Worker**
+```
+http://127.0.0.1:7776/debug/pprof/goroutine?debug=2
 ```
 
 This will spit out a ton of text, so you may want to redirect its output to a file (or just copy-paste it all from your terminal output).
