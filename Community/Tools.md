@@ -50,3 +50,6 @@
 
 * [fly-lint.vim](https://github.com/cappyzawa/fly-lint.vim), a **Vim** plugin to
   lint Concourse pipelines
+
+* [concourse\-pipeline\-jsonschema](https://github.com/cappyzawa/concourse-pipeline-jsonschema) is the Json Schema for Concourse Pipeline. This can complete and diagnose Concourse Pipeline by using with [yaml\-language\-server](https://github.com/redhat-developer/yaml-language-server)
+  * [yaml\-language\-server](https://github.com/redhat-developer/yaml-language-server) is can be used in **VSCode**, **Atom**, **Eclipse**, **Emacs** and **Vim**
