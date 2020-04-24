@@ -5,8 +5,8 @@
   deploying Concourse in a single command.
 
 * [Concourse Helm
-  Chart](https://github.com/kubernetes/charts/tree/master/stable/concourse). The
-  latest stable Helm chart for deploying Concourse into k8s.
+  Chart](https://github.com/concourse/concourse-chart). The
+  latest Helm chart for deploying Concourse into k8s.
 
 * [Concourse Formula](https://github.com/marco-m/concourse-ci-formula) by
   [**@marco-m.**](https://github.com/marco-m.) All-in-one Concourse installation
