@@ -31,10 +31,12 @@ The actual line might be this:
 
 # max containers reached
 
-This is seen when...
+This is seen when the container count on a worker reaches max values(255).
 
-To resolve do...
+To resolve do
 
+You have to manually kill the worker and it's volume, remember this will fail the other builds that are utilizing the same worker.
+Optionally you can land-worker, and wait for the containers to finish the task assigned and get cleaned-up. Which will make space for the new containers.  
 
 
 # unknown handle
