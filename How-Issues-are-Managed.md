@@ -90,17 +90,6 @@ Each label is further described in the [Anti Patterns
 document](https://github.com/concourse/concourse/wiki/Anti-Patterns).
 
 
-#### `wontfix` and `invalid`
-
-The `wontfix` label is applied when there is no intention to follow through
-with the issue, probably because it just isn't a priority. This is typically
-applied to [stale issues](#staleness).
-
-The `invalid` label is similar but is more specifically for issues that appear
-to not actually demonstrate anything wrong with Concourse itself (either
-working as intended or a problem with the user's environment, not Concourse).
-
-
 ### Process Lifecycle
 
 #### `size/*` (complexity estimates)
@@ -108,13 +97,6 @@ working as intended or a problem with the user's environment, not Concourse).
 These labels are a rough estimate of the complexity for the issue,
 implementation-wise. They are typically applied to issues that are prioritized
 in the backlog of one of our [projects](#projects).
-
-
-#### `triage`
-
-This label is applied to new issues automatically and is removed once someone
-has looked at the issue and handled it accordingly (perhaps by replying or just
-adding more descriptive labels).
 
 
 #### `paused`, `documented`
@@ -145,48 +127,3 @@ automatically transferred to "Done" when they are closed.
 Milestones are used for release planning. They may sometimes be given a due
 date to reflect the estimated time of the release. This is more to set
 expectations and is never a firm date.
-
-
-## Pivotal Backlogs
-
-The Concourse team at Pivotal uses [organization-wide
-projects](https://github.com/orgs/concourse/projects) as part of our day-to-day
-engineering/backlog workflow.
-
-An issue will be entered into one of these projects when we're considering
-implementing it ourselves. From there the issue may progress through the
-following project columns:
-
-* **Icebox**: issues that are on the backburner, in no particular order. They
-  may have not yet been validated and there may be no plan to work on them yet.
-
-* **Backlog**: issues that are prioritized for being worked on by our team.
-
-* **In Flight**: issues that are actively being worked on.
-
-* **Done**: issues that are either complete (if they were worked on) or
-  otherwise closed.
-
-An issue may be removed from a project and optionally given a `good first
-issue` or `help wanted` label. This would typically happen if we don't expect
-our team at Pivotal to get to it any time soon.
-
-
-## Staleness
-
-When an issue is inactive for 60 days, a [stale
-bot](https://probot.github.io/apps/stale/) will drop by, tentatively add a
-`wontfix` label, and leave a comment asking if anything can/should be done to
-keep the issue moving along.
-
-After seven more days of inactivity, the issue will be closed. This is really
-just to keep the project tidy. Sometimes issues pile up because they're
-duplicates, or a feature request that didn't gel with anyone, or a one-off bug
-that no one else was able to reproduce (perhaps an issue local to the
-reporter's environment).
-
-It takes a lot of time for a human to go through and constantly check for these
-situations, so we've removed the humanity from the process and left the dirty
-work to a robot. Please don't feel offended if you feel an issue has been
-unjustly closed. Feel free to open another issue and reference the original
-instead!
