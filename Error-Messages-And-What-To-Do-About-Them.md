@@ -46,8 +46,24 @@ This is seen when...
 To resolve do...
 
 
-# Unknown Process
+# unknown handle
 
 This is seen when...
 
 To resolve do...
+
+
+# unknown Process
+
+This is seen when...
+
+To resolve do...
+
+# ProcessNotFoundError
+`Backend error: Exit status: 404, message: {"Type":"ProcessNotFoundError","Message":"unknown process: task","Handle":"","ProcessID":"task","Binary":""}`
+
+This is seen when a worker restarts when pipeline is running.
+
+To resolve do
+Check why your worker restarted, If deployed into k8s, `kubectl describe pod pod-name` will show you why the pod restarted. In my experience it is due to Probe failures which is due to OOM, so adding additional memory will help you solve this.
+I would recommend checking the resources allocated to your concourse Instance and the limits of underlying nodes on which concourse is running. There is no proper solution for OOM error, except to tune resource values to match your requirement.
