@@ -79,3 +79,12 @@ For each PR, check for the following:
   * If so, you don't have to add them right now, you can just add the "needs-exposed" label.
 * Are there any issues that the PR "fixed/closed" but didn't actually fix/close?
   * If so, go close them and reference the PR.
+* Each pull request should have the appropriate labels before merging. One of (or multiple if necessary) the following labels is required to be attached to each pull request:
+  * `breaking`: this means that the pull request contains a breaking change or, in other words, backwards-incompatible. An example of this would be the new algorithm in v6.0.0, where it introduced a change in behaviour in how versions would be determined for the next build of a job. Normally we try our best to avoid introducing any breaking changes, but if it happens it would mean a major version bump in the concourse version.
+  * `enhancement`: another word for feature, where we are introducing something new that adds on to the existing concourse functionality. An example would be a new fly command.
+  * `bug`: a pull request that fixes an existing bug within a previous released version of concourse would be labelled as bug. An example would be a pull request that fixes a bug in concourse that caused the web nodes to panic.
+  * `release/no-impact`: no changes to the existing concourse functionality or behaviour are introduced. For example, a README.md change or refactors that do not change any behaviour.
+  
+  These required labels are necessary for the generation of release notes when a new version of Concourse is released. Each pull request will be put into the section associated to its label (eg. a pull request labelled with `bug` will be put into the `Bug` section of the release note).
+
+  If you want your pull request description to be placed at or near the top of its section, you can add a `priority` label to the pull request. You would normally want this if the pull request introduces some behaviour that is of high importance within the release.
