@@ -134,3 +134,7 @@ eg.
 - `time.Time` allows direct conversion while parsing `int64` to `time.Time` needs error handling.
 - `timestamp with time zone` allows the value to be rendered as a local time in the client. It will store local time if time zone offset is specified otherwise it will use the time of Postgres session, which means when interpreted on client the value is already converted to local time zone.
 - `timestamp` without a time zone will store the value in UTC. Even with time zone offset specified when saving it will still strip out that time zone information, which makes it less flexible and shifting the responsibility of figuring out correct time zone to client. 
+
+### Postgres
+
+Use type `bigint` instead of `int` so worrying about running out of namespace no more. Nowadays 64bit system is widely adopted. 4 bytes `int` and 8 bytes `bigint` yields no difference in terms of storage and performance. 
