@@ -137,4 +137,4 @@ eg.
 
 ### Postgres
 
-Use type `bigint` instead of `int` so worrying about running out of namespace no more. Nowadays 64bit system is widely adopted. 4 bytes `int` and 8 bytes `bigint` yields no difference in terms of storage and performance. 
+Use type `bigserial` instead of `serial` so worrying about running out of namespace no more. Nowadays 64bit system is widely adopted. 4 bytes `int` (underneath primitive type of `serial`) and 8 bytes `bigint` yields no difference in terms of storage and performance. 
