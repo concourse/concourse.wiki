@@ -19,6 +19,27 @@ GROUP BY query
 ORDER BY age desc;
 ```
 
+...currently active running queries:
+
+```sql
+SELECT count(*), coalesce(max(age(clock_timestamp(), query_start)), '0 seconds'::interval) as age, regexp_replace(query, '[\s\t\n]+', ' ', 'g') as query
+FROM pg_stat_activity 
+WHERE query != '<IDLE>' AND query NOT ILIKE '%pg_stat_activity%' AND state = 'active'
+GROUP BY query 
+ORDER BY age DESC;
+```
+
+## Show what queries are blocked and what they are blocked on
+
+```sql
+select pid,
+       usename,
+       pg_blocking_pids(pid) as blocked_by,
+       query as blocked_query
+from pg_stat_activity
+where cardinality(pg_blocking_pids(pid)) > 0;
+```
+
 ## Show the top N slowest queries
 
 ```sql
