@@ -63,28 +63,26 @@ If you'd like to add a tutorial or guide to this list, just edit the wiki!
 * [Concourse Badges](http://engineering.pivotal.io/post/concourse-badges/) by Pivotal Engineering.
 
 * [Concourse with an HTTP/HTTPS
-  Proxy](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/http-proxy-config)
-  by [Pivotal Services](https://github.com/pivotalservices). A guide on
+  Proxy](https://github.com/vmware-tanzu-labs/concourse-pipeline-samples/tree/master/concourse-pipeline-hacks/http-proxy-config)
+  by [VMware Tanzu Labs](https://github.com/vmware-tanzu-labs). A guide on
   configuring your Concourse deployment in an environment with an HTTP/HTTPS
   proxy
 
 * [Concourse pipelines in an offline
   environment](https://github.com/pivotal-cf/pcf-pipelines/blob/master/docs/offline-pipelines.md)
-  by [Pivotal Services](https://github.com/pivotalservices). A guide on
-  configuring pipelines in an environment with limited or isolated access to the
+  A guide on configuring pipelines in an environment with limited or isolated access to the
   Internet
 
 ## Integrations
 
 * [Vault Integration with
-  Concourse](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-patterns/vault-integration)
-  by [Pivotal Services](https://github.com/pivotalservices). Describes Vault
+  Concourse](https://github.com/vmware-tanzu-labs/concourse-pipeline-samples/tree/master/concourse-pipeline-patterns/vault-integration)
+  by [VMware Tanzu Labs](https://github.com/vmware-tanzu-labs). Describes Vault
   configurations for integration with a BOSH-deployed Concourse server.
 
 * [Secure credential automation with
   Vault](https://github.com/pivotal-cf/pcf-pipelines/blob/master/docs/vault-integration.md)
-  by [Pivotal Services](https://github.com/pivotalservices). Examples of using
-  Vault for credentials management in Concourse pipelines
+  Examples of using Vault for credentials management in Concourse pipelines
 
 * [CredHub Integration with
   Concourse](https://github.com/pivotal-cf/pcf-pipelines/blob/master/docs/credhub-integration.md)
@@ -92,8 +90,8 @@ If you'd like to add a tutorial or guide to this list, just edit the wiki!
   integration of a BOSH-deployed Concourse server with CredHub
 
 * [Concourse integration with
-  UAA](https://github.com/pivotalservices/concourse-pipeline-samples/tree/master/concourse-pipeline-patterns/uaa-authentication)
-  by [Pivotal Services](https://github.com/pivotalservices). A guide on securing
+  UAA](https://github.com/vmware-tanzu-labs/concourse-pipeline-samples/tree/master/concourse-pipeline-patterns/uaa-authentication)
+  by [VMware Tanzu Labs](https://github.com/vmware-tanzu-labs). A guide on securing
   teams in Concourse using UAA as an identity provider
 
 ## Development
