@@ -21,7 +21,7 @@ If you'd like to add a tutorial or guide to this list, just edit the wiki!
 
 * [Concourse
   Samples](https://github.com/pivotalservices/concourse-pipeline-samples) by
-  [Pivotal Services](https://github.com/pivotalservices). This repository
+  [VMware Tanzu Labs](https://github.com/vmware-tanzu-labs). This repository
   contains code samples and recipes for common Concourse pipelines and
   deployment patterns
 
