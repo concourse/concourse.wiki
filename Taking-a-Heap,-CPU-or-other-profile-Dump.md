@@ -1,14 +1,24 @@
 To analyze one of the pprof profiles available for Go for Concourse we can leverage `http://127.0.0.1:DEBUG_BIND_PORT/debug/pprof` endpoint. The value of `DEBUG_BIND_PORT` depends on what process you are inspecting. For the `web` process, the default port is `8079`. For the `worker` process, the default port is `7076`. These values can be overridden by the `CONCOURSE_DEBUG_BIND_PORT` environment variable.
 
-For the rest of this wiki page, we'll use the default `DEBUG_BIND_PORT` for the `web` process of `8079`.
-
 For example to get a heap dump, run;
 
-`curl http://localhost:8079/debug/pprof/heap > DUMP_FILE` 
+#### Web
+
+`curl http://localhost:8079/debug/pprof/heap > DUMP_FILE`
+
+#### Worker
+
+`curl http://localhost:7776/debug/pprof/heap > DUMP_FILE`
 
 Or if you are looking for the MemStats, run;
 
-`curl http://localhost:8079/debug/pprof/heap?debug=1 > DUMP_FILE` 
+#### Web
+
+`curl http://localhost:8079/debug/pprof/heap?debug=1 > DUMP_FILE`
+
+#### Worker
+
+`curl http://localhost:7776/debug/pprof/heap?debug=1 > DUMP_FILE`
 
 This can be analyzed using;
 
