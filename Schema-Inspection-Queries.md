@@ -122,12 +122,5 @@ ORDER BY 1, 2;
 select table_name, pg_relation_size(quote_ident(table_name))
 from information_schema.tables
 where table_schema = 'public'
-order by 2 DESC limited 5;
-ERROR:  syntax error at or near "limited"
-LINE 4: order by 2 DESC limited 5;
-                        ^
-atc=> select table_name, pg_relation_size(quote_ident(table_name))
-from information_schema.tables
-where table_schema = 'public'
 order by 2 DESC limit 5
 ```
