@@ -1,4 +1,4 @@
-I wanted to jot down a few notes on how to start up Concourse using the binaries in Mac OS.
+I wanted to jot down a few notes on how to start up Concourse using the binaries in Mac OS for testing purposes.
 
 1. Download the binaries from the github releases page.
 
