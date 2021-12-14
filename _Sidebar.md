@@ -24,6 +24,7 @@
 * [[Taking a Heap, CPU or other profile Dump]]
 * [[LDAP Server Setup]]
 * [[Error Messages And What To Do About Them]]
+* [[Starting up Concourse using binaries]]
 
 ### Pivotal 👀 only
 * [[Pivotal-👀-only]]
