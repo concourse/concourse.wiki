@@ -129,12 +129,12 @@ eg.
 
 ### Timestamps
 
-*TL;DR* In Concourse Go, try use type `time.Time` for timestamps. In Postgresql, define timestamp type of data with `timestamp with time zone`.
+*TL;DR* In Concourse Go, try to use type `time.Time` for timestamps. In PostgreSQL, define timestamp type of data with `timestamp with time zone`.
 
 - `time.Time` allows direct conversion while parsing `int64` to `time.Time` needs error handling.
-- `timestamp with time zone` allows the value to be rendered as a local time in the client. It will store local time if time zone offset is specified otherwise it will use the time of Postgres session, which means when interpreted on client the value is already converted to local time zone.
-- `timestamp` without a time zone will store the value in UTC. Even with time zone offset specified when saving it will still strip out that time zone information, which makes it less flexible and shifting the responsibility of figuring out correct time zone to client. 
+- `timestamp with time zone` allows the value to be rendered as a local time in the client. It will store local time if time zone offset is specified otherwise it will use the time of PostgreSQL session, which means when interpreted on client the value is already converted to local time zone.
+- `timestamp` without a time zone will store the value in UTC. Even with time zone offset specified when saving it will still strip out that time zone information, which makes it less flexible and shifting the responsibility of figuring out the correct time zone to the client.
 
-### Postgres
+### PostgreSQL
 
-Use type `bigserial` instead of `serial` so worrying about running out of namespace no more. Nowadays 64bit system is widely adopted. 4 bytes `int` (underneath primitive type of `serial`) and 8 bytes `bigint` yields no difference in terms of storage and performance. 
+Use type `bigserial` instead of `serial` so no one has to worry about running out of namespace anymore. Nowadays, 64bit system is widely adopted. 4 bytes `int` (underneath primitive type of `serial`) and 8 bytes `bigint` yields no difference in terms of storage and performance. 
