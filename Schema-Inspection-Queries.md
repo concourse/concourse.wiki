@@ -44,9 +44,9 @@ where cardinality(pg_blocking_pids(pid)) > 0;
 
 ```sql
 SELECT
-  total_time / calls AS avg_time,
+  total_exec_time / calls AS avg_time,
   calls,
-  total_time,
+  total_exec_time,
   rows,
   100.0 * shared_blks_hit / nullif(shared_blks_hit + shared_blks_read, 0) AS hit_percent,
   regexp_replace(query, '[\s\t\n]+', ' ', 'g')
