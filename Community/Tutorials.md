@@ -13,8 +13,6 @@ If you'd like to add a tutorial or guide to this list, just edit the wiki!
 
 ## Learning Concourse
 
-* [Concourse Tutorial](https://concoursetutorial.com/) by [Stark & Wayne](https://starkandwayne.com/). A linear sequence of tutorials for learning how to use Concourse.
-
 * [How To Set Up Continuous Integration Pipelines with Concourse CI on Ubuntu
   16.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-continuous-integration-pipelines-with-concourse-ci-on-ubuntu-16-04)
   by [Digital Ocean](https://www.digitalocean.com/)
